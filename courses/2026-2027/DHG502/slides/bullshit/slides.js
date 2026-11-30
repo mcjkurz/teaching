@@ -76,6 +76,10 @@ window.SECTIONS = [
       const [lo, hi] = s.range || [Math.min(...s.y), Math.max(...s.y)];
       const Y = v => T + (1 - (v - lo) / (hi - lo)) * (H - T - B);
       const side = si === 1 && o.dual ? 'R' : 'L';
+      if (o.dual) {   // colour the axis line itself, so each line is tied to its axis
+        const ax = side === 'L' ? L : W - R;
+        el('line', { x1: ax, x2: ax, y1: T, y2: H - B, stroke: s.color, 'stroke-width': 4 }, svg);
+      }
       if (si === 0 || o.dual) {
         for (let k = 0; k <= 4; k++) {
           const v = lo + (hi - lo) * k / 4, y = Y(v);
@@ -91,10 +95,11 @@ window.SECTIONS = [
     el('rect', { x: L, y: T, width: W - L - R, height: H - T - B }, cp);
     xs.forEach((x, i) => { if (i % (o.every || 1) === 0) el('text', { x: X(x), y: H - B + 24, 'text-anchor': 'middle', 'font-size': 16, fill: C.mute }, svg, x); });
     let lx = L + 14;
-    series.forEach(s => {
+    series.forEach((s, si) => {
+      const name = o.dual ? s.name + (si === 0 ? ' (left axis)' : ' (right axis)') : s.name;
       el('rect', { x: lx, y: T + 12, width: 18, height: 6, fill: s.color }, svg);
-      const t = el('text', { x: lx + 26, y: T + 21, 'font-size': 18, fill: s.color, 'font-weight': 600 }, svg, s.name);
-      lx += 40 + s.name.length * 9.5;
+      el('text', { x: lx + 26, y: T + 21, 'font-size': 18, fill: s.color, 'font-weight': 600 }, svg, name);
+      lx += 40 + name.length * 9.2;
     });
   }
 
@@ -170,6 +175,7 @@ window.SECTIONS = [
       key: (e, step) => { if (e.key === 'r' || e.key === 'R') { seed++; res = null; draw(step); return true; } return false; }
     };
     onReady(() => {
+      draw(0);   // draw at load, so that fit.js measures the slide with its chart in place
       const b = document.getElementById('dredge-btn');
       if (b) b.addEventListener('click', e => { e.stopPropagation(); b.blur(); seed++; res = null; const s = document.getElementById('s-dredge'); draw(s.querySelector('[data-step="1"].on') ? 1 : 0); });
     });
@@ -186,8 +192,8 @@ window.SECTIONS = [
       const k = +inp.value;   // 0 = honest (from zero), 1 = zoomed in
       const lo = 0 + k * 400, hi = 500 - k * 55;
       lines(svg, years, [
-        { name: 'Digitized newspaper issues (thousands)', y: a, color: C.ink, range: [0, 60] },
-        { name: 'Students enrolled in history', y: b, color: C.seal, range: [lo, hi] }
+        { name: 'Newspaper issues (thousands)', y: a, color: C.ink, range: [0, 60] },
+        { name: 'History students', y: b, color: C.seal, range: [lo, hi] }
       ], { dual: true, w: 900, h: 380, every: 1 });
       const r = pearson(a, b);
       document.getElementById('dual-out').textContent = `right axis ${fmt(lo)}–${fmt(hi)}`;

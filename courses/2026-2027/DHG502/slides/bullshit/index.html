@@ -340,20 +340,20 @@
 </section>
 
 <section class="slide" id="s-trends" data-sec="spur">
-  <h2>Any two rising trends are correlated</h2>
+  <h2>Any two steady trends are correlated</h2>
   <div class="two" style="gap:26px">
     <div class="stack" style="gap:8px"><img class="img flat" src="assets/autism.jpg" alt="Organic food sales and autism diagnoses"><p class="note" style="font-size:19px">A joke posted on Reddit compares American sales of organic food with the number of autism diagnoses (r = 0.9971). It mocks people who blame vaccines for autism because both rose at the same time.</p></div>
     <div class="stack" style="gap:8px" data-step="1"><img class="img flat" src="assets/storks.jpg" alt="Brooding storks and newborn babies"><p class="note" style="font-size:19px">In 1988 a chemist published a similar joke in the journal Nature, “A New Parameter for Sex Education”: storks nesting in West Germany declined together with the number of babies born.</p></div>
   </div>
-  <div class="callout" data-step="2" style="font-size:22px">Anything that grows steadily, such as the emails in an inbox, a child’s height or the year on the calendar, correlates with every other growing quantity.</div>
+  <div class="callout" data-step="2" style="font-size:22px">Two quantities that change steadily in the same direction are always correlated, whether both rise (organic food and autism diagnoses) or both fall (storks and babies). Emails in an inbox, a child’s height and the year on the calendar all rise, while the cost of storing data falls, and a rising quantity paired with a falling one gives a negative correlation.</div>
 </section>
 
 <section class="slide" id="s-dual" data-sec="spur">
   <h2>Two y-axes: the designer decides where the lines meet</h2>
-  <p class="lead" style="font-size:21px;margin-bottom:6px">Two invented yearly series share one chart, each with its own vertical axis. The slider changes only the range of the right-hand axis, and the data stay the same.</p>
+  <p class="lead" style="font-size:21px;margin-bottom:6px">Two invented yearly series share one chart. The black line is read on the <b>left axis</b> (digitized newspaper issues, in thousands), and the red line on the <b>right axis</b> (students enrolled in history). The slider changes only the range of the right axis, and the data stay the same.</p>
   <svg id="dual-svg" class="chart" style="width:740px"></svg>
   <div class="ctrl" style="width:740px"><span style="font-size:20px">from zero</span><input id="dual-k" type="range" min="0" max="1" step="0.01" value="0"><span style="font-size:20px">zoomed in</span><output id="dual-out" style="font-size:18px;min-width:190px"></output></div>
-  <div class="callout" data-step="1" style="font-size:23px;margin-top:8px">The data are invented and never change (<span id="dual-r"></span>). Only the range of the right axis moves, and with it our impression of a link. Vigen also smooths his lines with splines, which makes the match look even better.</div>
+  <div class="callout" data-step="1" style="font-size:23px;margin-top:8px">With the right axis starting at zero, the red line is almost flat, because enrollment hardly changes. Zoomed in to 400–445, the same small changes fill the whole height, and the red line seems to climb together with the black one (<span id="dual-r"></span>). Vigen also smooths his lines with splines, which makes the match look even better.</div>
 </section>
 
 <!-- ═══════════ 5. Numbers and context -->
