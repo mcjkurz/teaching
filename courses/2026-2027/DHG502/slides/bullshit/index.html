@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calling Bullshit — DHG 502</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+
+<!-- ─────────── Title -->
+<section class="slide full title-slide" id="s-title">
+  <div class="big-en">Calling Bullshit</div>
+  <div class="big-zh">識破胡扯</div>
+  <div class="rule"></div>
+  <div class="quote">“Numbers are ideal vehicles for promulgating bullshit. They feel objective, but are easily manipulated to tell whatever story one desires.”</div>
+  <div class="title-pics bs">
+    <figure><img src="assets/cover.jpg" alt="Calling Bullshit, book cover">Bergstrom &amp; West</figure>
+    <figure><img src="assets/storks.jpg" alt="Storks and babies chart">storks and babies</figure>
+  </div>
+  <div class="hint">DHG 502 Digital Approaches in Historical Research · Week 12 &nbsp;·&nbsp; <kbd>←</kbd> <kbd>→</kbd> navigate &nbsp;·&nbsp; <kbd>1</kbd>–<kbd>9</kbd> sections &nbsp;·&nbsp; <kbd>F</kbd> fullscreen</div>
+</section>
+
+<!-- ═══════════ 1. What is bullshit? -->
+<section class="slide" id="s-book" data-sec="intro">
+  <h2>Today’s reading: Chapters 4 and 5</h2>
+  <div class="two mid" style="gap:44px">
+    <figure class="pic" style="flex:none;width:270px;margin:0"><img src="assets/cover.jpg" alt="Calling Bullshit, book cover" style="height:415px;object-fit:contain;filter:none"></figure>
+    <div class="stack">
+      <p class="lead" style="font-size:30px">Carl T. Bergstrom (a biologist) and Jevin D. West (an information scientist) teach a course called “Calling Bullshit” at the University of Washington, and in 2020 they turned it into this book.</p>
+      <div class="st" data-step="1"><i>4</i><div><b>Causality</b>: how a correlation becomes a story about causes.</div></div>
+      <div class="st" data-step="2"><i>5</i><div><b>Numbers and Nonsense</b>: how correct numbers can still mislead the reader.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-def" data-sec="intro">
+  <h2>Their definition of bullshit</h2>
+  <div class="two mid" style="gap:40px">
+    <div class="bq" style="flex:1.7;font-size:31px">Bullshit involves language, <b>statistical figures, data graphics</b>, and other forms of presentation intended to persuade or impress an audience by distracting, overwhelming, or intimidating them with a <b>blatant disregard for truth</b>, logical coherence, or what information is actually being conveyed.<span class="src">Bergstrom and West, Calling Bullshit, Chapter 3</span></div>
+    <img class="img" src="assets/storks.jpg" alt="Storks and babies" style="flex:1;width:340px">
+  </div>
+  <div class="callout" data-step="1">Today we look at the statistical figures and the data graphics, which are also the materials of our final projects.</div>
+</section>
+
+<section class="slide" id="s-da" data-sec="intro">
+  <h2>Why historians and literary scholars should care</h2>
+  <div class="two" style="gap:24px">
+    <img class="img flat" src="assets/chronicle.jpg" alt="The Digital Humanities Debacle, Chronicle of Higher Education" style="height:190px;object-fit:cover;object-position:top">
+    <img class="img flat" src="assets/critical-inquiry.jpg" alt="The Computational Case against Computational Literary Studies" style="height:190px;object-fit:cover;object-position:top">
+  </div>
+  <div class="steps" style="margin-top:16px;gap:12px">
+    <div class="st" style="font-size:24px"><i>1</i><div>In <b>computational literary studies</b>, scholars count words, measure the similarity of texts and run statistical tests over hundreds or thousands of novels and poems.</div></div>
+    <div class="st" data-step="1" style="font-size:24px"><i>2</i><div>In 2019 the literary scholar <b>Nan Z. Da</b> (University of Notre Dame) published an article in the journal Critical Inquiry, for which she had re-run several of these published analyses herself.</div></div>
+    <div class="st" data-step="2" style="font-size:24px"><i>3</i><div>She argued that many of the statistical results were weak, and that the interpretations built on them claimed more than the numbers could support. A long public debate followed, for example in the Chronicle of Higher Education.</div></div>
+  </div>
+</section>
+
+<!-- ═══════════ 2. Correlation -->
+<section class="slide" id="s-kiss" data-sec="corr">
+  <h2>A study of first kisses (2018)</h2>
+  <div class="two mid" style="gap:30px">
+    <img class="img flat" src="assets/kissed-paper.jpg" alt="Never Been Kissed, research article" style="flex:none;height:440px;width:auto;object-fit:contain">
+    <div class="stack" style="flex:1.1;gap:16px">
+      <p class="lead" style="font-size:26px">Three researchers asked over seven hundred students at an American university, in an online survey, whether they had ever kissed a romantic partner before they started college.</p>
+      <p class="lead" data-step="1" style="font-size:26px">The same survey measured the students’ personality traits, such as their self-esteem, and many other features of their lives.</p>
+      <div class="bq" data-step="2" style="font-size:28px">Their result: “Positive self-esteem is among the best predictors of having had a first kiss prior to college.”</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-kiss2" data-sec="corr">
+  <h2>Correlation is not causation</h2>
+  <div class="two" style="gap:36px">
+    <div class="bq" style="flex:1.6;font-size:27px">It’s a nice story, but even though the study found an association between self-esteem and kissing, it is not so obvious which way that association goes. <b>It’s possible that self-esteem leads to kissing. But it’s also possible that kissing leads to self-esteem.</b> Or maybe kissing neither causes nor is caused by self-esteem. Maybe both are caused by having great hair.</div>
+    <div class="dstack" style="flex:1;margin-top:20px">
+      <img src="assets/d-assoc.jpg" alt="Self-esteem is associated with kissing">
+      <img src="assets/d-cause.jpg" alt="Self-esteem causes kissing" data-step="1">
+      <img src="assets/d-reverse.jpg" alt="Kissing causes self-esteem" data-step="2">
+    </div>
+  </div>
+  <div class="callout" data-step="3">“This objection introduces us to a pervasive source of bullshit. People take evidence about the association between two things and try to sell you a story about how one causes the other.”</div>
+</section>
+
+<section class="slide" id="s-diagrams" data-sec="corr">
+  <h2>Drawing causal stories</h2>
+  <div class="dstack" style="gap:30px;margin-top:10px">
+    <div><img src="assets/d-path.jpg" alt="Self-esteem, romantic relationships, kissing" style="max-height:70px"><div class="lbl2">a chain with an intermediate step</div></div>
+    <div data-step="1"><img src="assets/d-romance.jpg" alt="Romantic relationships cause both" style="max-height:130px"><div class="lbl2">a relationship causes both self-esteem and kissing</div></div>
+    <div data-step="2"><img src="assets/d-feedback.jpg" alt="Feedback loop" style="max-height:130px"><div class="lbl2">a feedback loop: each one strengthens the other</div></div>
+  </div>
+  <div class="callout" data-step="3">A dashed line means “is associated with”, and an arrow means “causes”. The data from the survey look the same under all of these diagrams.</div>
+</section>
+
+<section class="slide" id="s-vikings" data-sec="corr">
+  <h2>What is a linear correlation?</h2>
+  <div class="two mid" style="gap:36px">
+    <img class="img flat" src="assets/vikings.jpg" alt="Height and weight of the 2018 Minnesota Vikings" style="flex:1.1">
+    <div class="bq" style="flex:1;font-size:27px">The easiest way to understand linear correlations is to imagine a scatter plot relating two kinds of measurements, such as the heights and weights of football players. We call each type of measurement a <b>variable</b>. Loosely speaking, two variables are linearly correlated if we can draw a slanted line that gets close to most of the points.</div>
+  </div>
+</section>
+
+<section class="slide" id="s-coef" data-sec="corr">
+  <h2>The correlation coefficient <i>r</i>, from −1 to +1</h2>
+  <div class="two" style="gap:36px">
+    <div style="flex:1"><svg id="coef-svg" class="chart"></svg></div>
+    <div class="stack" style="flex:1.05">
+      <div class="ctrl"><span>r</span><input id="coef-r" type="range" min="-1" max="1" step="0.01" value="0.78"><output id="coef-out"></output></div>
+      <div class="st" data-step="1" style="font-size:26px"><i>1</i><div><b>+1</b>: meters and kilometers. <b>−1</b>: time played and time remaining in a hockey game.</div></div>
+      <div class="st" data-step="2" style="font-size:26px"><i>2</i><div><b>−0.07</b>: two scores from a personality questionnaire, impulsivity and neuroticism (a tendency to anxiety and worry). Knowing one score tells us almost nothing about the other.</div></div>
+      <div class="st" data-step="3" style="font-size:26px"><i>3</i><div><b>0.78</b>: how much American college football teams spent and how many games they won, from 2006 to 2015 (next slide).</div></div>
+      <img class="img flat" src="assets/coef-strip.jpg" alt="Scatter plots for different correlation coefficients" style="width:100%" data-step="4">
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-football" data-sec="corr">
+  <h2>Money and success: which way does it go?</h2>
+  <div class="two mid" style="gap:36px">
+    <img class="img flat" src="assets/football.jpg" alt="College football rankings, budget against success" style="flex:1;max-width:480px">
+    <div class="stack" style="flex:1.1;gap:16px">
+      <p class="lead" style="font-size:24px">Each dot is one American college football team from 2006 to 2015. The vertical axis ranks the teams by how much they spent, and the horizontal axis ranks them by how often they won.</p>
+      <div class="bq" data-step="1" style="font-size:25px">“Of course, the correlation is not perfect; outliers like Boise State have produced more wins than expected given their small budgets. <b>It’s not clear which way causality goes: Does money breed success, or does success generate more revenue</b> from television, licensing, and donations? Most likely it goes both ways.”</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 3. From correlation to causation -->
+<section class="slide" id="s-four" data-sec="cause">
+  <h2>Four stories for one correlation</h2>
+  <div class="two mid" style="gap:40px">
+    <img class="img flat" src="assets/four-options.jpg" alt="Possibilities if A is correlated with B" style="flex:none;width:440px">
+    <div class="stack" style="gap:20px">
+      <div class="st" data-step="1"><i>1</i><div><b>A causes B</b>: self-esteem leads to kissing.</div></div>
+      <div class="st" data-step="2"><i>2</i><div><b>B causes A</b>, the <b>reverse</b> direction: kissing raises self-esteem.</div></div>
+      <div class="st" data-step="3"><i>3</i><div>A <b>common cause</b> C produces both of them, which statisticians call <b>confounding</b>.</div></div>
+      <div class="st" data-step="4"><i>4</i><div>The two are unrelated, and the correlation is a <b>coincidence</b>.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-icecream" data-sec="cause">
+  <h2>Ice cream and sharks</h2>
+  <div class="two mid" style="gap:36px">
+    <img class="img flat" src="assets/icecream.jpg" alt="Ice cream sales and shark attacks" style="flex:none;width:560px">
+    <div class="stack">
+      <p class="lead" style="font-size:30px">Both curves rise in the summer and fall in the winter, and they match very closely.</p>
+      <div class="callout" data-step="1" style="font-size:28px">The common cause is the weather: on hot, sunny days more people buy ice cream, and more people swim in the sea.</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-press" data-sec="cause">
+  <h2>How the popular press turns correlation into cause</h2>
+  <div class="bq" style="font-size:28px">“Unfortunately, one of the most frequent misuses of data, particularly in the popular press, is <b>to suggest a cause-and-effect relationship based on correlation alone</b>. This is classic bullshit, in the vein of our earlier definition, because often the reporters and editors responsible for such stories don’t care what you end up believing.”</div>
+  <div class="callout" data-step="1" style="font-size:25px">One research team took the fifty medical studies (about diet, pollution, exercise and treatments) that were shared most often on Facebook and Twitter. Only fifteen of these studies were designed in a way that could show cause and effect, yet nearly half of the news articles about them described the results as causes.</div>
+</section>
+
+<section class="slide" id="s-exercise" data-sec="cause">
+  <h2>Exercise and cancer: from a correlation to advice</h2>
+  <div class="two" style="gap:30px">
+    <p class="lead" style="flex:1;font-size:26px">In 2016 a large study in the Journal of the American Medical Association found that people who exercise less have higher rates of thirteen kinds of cancer. The study could show only a correlation, since people who exercise little may differ in many other ways.</p>
+    <div class="stack" style="flex:1">
+      <div class="headline" data-step="1"><small>Time</small>Exercise Can Lower Risk of Some Cancers by 20%</div>
+      <div class="headline" data-step="1"><small>Los Angeles Times</small>Exercising Drives Down Risk for 13 Cancers, Research Shows</div>
+      <div class="headline" data-step="1"><small>U.S. News &amp; World Report</small>Exercise Cuts Cancer Risk, Huge Study Finds</div>
+    </div>
+  </div>
+  <div class="callout" data-step="2">From such headlines it is a small step to advice like “exercise thirty minutes a day to prevent cancer”. Whenever you see advice of this kind, ask whether there is causal evidence behind it.</div>
+</section>
+
+<section class="slide" id="s-zillow" data-sec="cause">
+  <h2>Home prices and babies</h2>
+  <div class="two mid" style="gap:30px">
+    <img class="img flat" src="assets/zillow.jpg" alt="Change in housing price against change in fertility rate" style="flex:.8">
+    <div class="stack" style="gap:12px">
+      <p class="lead" style="font-size:22px">In 2018 Zillow, an American real estate website, compared American cities between 2010 and 2016. Each dot is one place: the horizontal axis shows how much home prices changed, and the vertical axis how much the birth rate of women aged 25 to 29 changed.</p>
+      <p class="lead" data-step="1" style="font-size:22px">Where prices rose most, births fell most. The report warned that this was only a correlation, and it suggested other explanations, such as well-paid careers that make it hard to have children before 30.</p>
+      <div class="headline" data-step="2" style="font-size:22px"><small>MarketWatch, a financial news website</small>Another Adverse Effect of High Home Prices: Fewer Babies</div>
+      <div class="callout" data-step="3" style="font-size:21px;margin-top:0">The chart also hints at a cause, since we usually put the cause on the horizontal axis and the effect on the vertical one.</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-grammar" data-sec="cause">
+  <h2>Causality hidden in grammar</h2>
+  <div class="vs" style="margin-top:10px">
+    <div><h3>Association (indicative)</h3>“If she <b>is</b> a Canadian, she is more likely to be bilingual.”<br><br>“Where minimum wage is higher, poverty is lower.”<div class="dstack" style="margin-top:22px"><img src="assets/d-assoc.jpg" alt="association"></div></div>
+    <div data-step="1"><h3>Causation (subjunctive)</h3>“If she <b>were</b> a Canadian, she would be more likely to be bilingual.”<br><br>“If minimum wage were to increase, poverty would decrease.”<div class="dstack" style="margin-top:22px"><img src="assets/d-cause.jpg" alt="causation"></div></div>
+  </div>
+  <div class="callout" data-step="2">The first sentence compares people we happen to pick, while the second imagines changing one person, and that change is a causal claim.</div>
+</section>
+
+<section class="slide" id="s-beer0" data-sec="cause">
+  <h2>Beer by the pitcher: the study</h2>
+  <div class="two mid" style="gap:30px">
+    <div class="stack" style="flex:1.2;gap:16px">
+      <p class="lead" style="font-size:26px">In 1986 the psychologist Scott Geller and his colleagues wanted to know what makes college students drink more beer.</p>
+      <p class="lead" data-step="1" style="font-size:26px">Their observers sat in college pubs, “behaving as normal patrons”, and recorded how many beers each student drank, and whether the beer came in a glass, a bottle or a pitcher (a large jug that a group shares).</p>
+      <p class="lead" data-step="2" style="font-size:26px">The chart shows how many ounces of beer each woman and each man drank, for each way of serving.</p>
+    </div>
+    <div class="stack" style="flex:1">
+      <img class="img" src="assets/beer.jpg" alt="A pitcher of beer and glasses" style="height:170px;object-fit:cover">
+      <img class="img flat" src="assets/beer-chart.jpg" alt="Ounces of beer per patron by glass, bottle and pitcher" data-step="2" style="max-height:260px;width:auto;align-self:center">
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-beer" data-sec="cause">
+  <h2>Beer by the pitcher: the story in the press</h2>
+  <div class="two" style="gap:26px">
+    <div class="bq" style="flex:1.7;font-size:23px">Students who drank beer from pitchers drank roughly two to four times as much beer as those who drank their beer by the glass or by the bottle. The original study was careful not to claim a causal relationship. But the claim evolved as reports of the study filtered through the popular press and into the broader discussion about alcohol abuse on college campuses. “People drink more <b>when</b> beer is consumed in pitchers” was taken to mean “People drink more <b>because</b> beer is consumed in pitchers.” Based on this, people started making prescriptive claims: <b>“We should ban pitchers so that students will drink less.”</b></div>
+    <img class="img" src="assets/beer.jpg" alt="A pitcher of beer and glasses" style="flex:1;align-self:center">
+  </div>
+  <div class="callout" data-step="1" style="font-size:24px;margin-top:10px">Students who intend to drink a lot order a pitcher. The intention causes both the pitcher and the drinking.</div>
+</section>
+
+<section class="slide" id="s-marsh" data-sec="cause">
+  <h2>The marshmallow test: the experiment</h2>
+  <div class="two" style="gap:28px">
+    <div class="stack" style="flex:1.1;gap:14px">
+      <p class="lead" style="font-size:24px">In experiments at Stanford University, which began in the late 1960s, a four-year-old child sat alone in a room with one marshmallow.</p>
+      <p class="lead" data-step="1" style="font-size:24px">The child could eat it at any time, but a child who waited until the experimenter came back (up to fifteen minutes later) received two marshmallows.</p>
+      <p class="lead" data-step="2" style="font-size:24px">Years later, the children who had waited longer had higher SAT scores (the standard American college entrance exam), and their parents described them as better adjusted teenagers.</p>
+    </div>
+    <img class="img" src="assets/marshmallow.jpg" alt="Marshmallow test infographic" style="flex:1.2;align-self:center">
+  </div>
+  <div class="callout" data-step="3" style="font-size:24px">The original researchers called this a correlation, and they warned that the family environment might explain both the waiting and the later success.</div>
+</section>
+
+<section class="slide" id="s-marsh2" data-sec="cause">
+  <h2>The marshmallow test: the press and a new study</h2>
+  <div class="two" style="gap:28px">
+    <div class="stack" style="flex:1">
+      <div class="headline"><small>Lifehacker</small>Build the Skill of Delayed Gratification</div>
+      <div class="headline"><small>Inc.</small>40-Year-Old Stanford Study Reveals the 1 Quality Your Children Need to Succeed In Life</div>
+    </div>
+    <div class="stack" style="flex:1.2;gap:14px">
+      <p class="lead" data-step="1" style="font-size:24px">A later research team repeated the experiment with many more children, and it also collected information about their families.</p>
+      <p class="lead" data-step="2" style="font-size:24px">The team found only a fraction of the original effect, and one factor explained both the patience at age four and the success as a teenager: the <b>wealth of the parents</b>.</p>
+    </div>
+  </div>
+  <div class="callout" data-step="3" style="font-size:24px">Children from wealthy families can trust that the second marshmallow will come, and wealth also helps them at school. Training children to wait therefore has no causal evidence behind it.</div>
+</section>
+
+<section class="slide" id="s-common" data-sec="cause">
+  <h2>Common cause and the direction of time</h2>
+  <div class="two mid" style="gap:40px">
+    <img class="img flat" src="assets/d-common.jpg" alt="Parents' affluence causes both" style="flex:none;width:500px">
+    <div class="stack" style="gap:22px">
+      <div class="st" data-step="1"><i>1</i><div>Causes act only <b>forward in time</b>, so success in high school cannot cause patience at age four.</div></div>
+      <div class="st" data-step="2"><i>2</i><div>When one factor (here the parents’ wealth) influences two variables, the two are <b>confounded</b>.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-posthoc" data-sec="cause">
+  <h2><i>Post hoc ergo propter hoc</i></h2>
+  <div class="two mid" style="gap:40px">
+    <div class="bq" style="flex:1.2;font-size:30px">Just because A happens before B does not mean that A causes B—even when A and B are associated. This mistake is so common and has been around for so long that it has a Latin name: <b>post hoc ergo propter hoc</b>. Translated, this means something like “after this, therefore because of it.”</div>
+    <svg class="chart" viewBox="0 0 420 300" style="flex:1">
+      <line x1="20" y1="150" x2="400" y2="150" stroke="#26221d" stroke-width="2"/>
+      <circle cx="90" cy="150" r="10" fill="#1d4f8a"/><text x="90" y="110" text-anchor="middle" font-size="22" fill="#1d4f8a" font-weight="600">geese arrive</text><text x="90" y="190" text-anchor="middle" font-size="19" fill="#7a7166">early September</text>
+      <circle cx="320" cy="150" r="10" fill="#b03a2e"/><text x="320" y="110" text-anchor="middle" font-size="22" fill="#b03a2e" font-weight="600">salmon run</text><text x="320" y="190" text-anchor="middle" font-size="19" fill="#7a7166">later that month</text>
+      <text x="205" y="260" text-anchor="middle" font-size="20" fill="#7a7166">“the fish don’t give a damn about the geese”</text>
+    </svg>
+  </div>
+</section>
+
+<section class="slide" id="s-pence" data-sec="cause">
+  <h2>“Smoking doesn’t kill”?</h2>
+  <p class="lead" style="font-size:22px;margin-bottom:8px">In 2000 Mike Pence, who later became Vice President of the United States, argued against government regulation of tobacco:</p>
+  <div class="bq" style="font-size:24px">Time for a quick reality check. Despite the hysteria from the political class and the media, smoking doesn’t kill. In fact, 2 out of every three smokers does not die from a smoking related illness and 9 out of ten smokers do not contract lung cancer.</div>
+  <div class="cards" style="margin-top:16px">
+    <div class="card" data-step="1"><h3>Probabilistic cause</h3><p>A makes B more likely. Most smokers never get lung cancer, but smoking makes it far more likely.</p></div>
+    <div class="card" data-step="2"><h3>Sufficient cause</h3><p>If A happens, then B will always happen as well.</p></div>
+    <div class="card" data-step="3"><h3>Necessary cause</h3><p>B can never happen unless A happens first. Miners who never smoked also get lung cancer.</p></div>
+  </div>
+  <div class="callout" data-step="4" style="font-size:23px">Pence treats a probabilistic cause as if it had to be sufficient. A large study found that about <b>two thirds</b> of smokers die of a smoking-related illness.</div>
+</section>
+
+<section class="slide" id="s-fever" data-sec="cause">
+  <h2>Is fever good for us? The question</h2>
+  <div class="two" style="gap:30px">
+    <div class="stack" style="flex:1.4;gap:14px">
+      <div class="st" style="font-size:25px"><i>1</i><div>Doctors often treat fever as a symptom to be brought down with drugs such as aspirin, paracetamol (Tylenol) or ibuprofen (Advil).</div></div>
+      <div class="st" data-step="1" style="font-size:25px"><i>2</i><div>Yet a moderate fever may help the body fight an infection: patients who develop a fever are more likely to survive an infection of the blood.</div></div>
+      <div class="st" data-step="2" style="font-size:25px"><i>3</i><div>This is only a correlation. Patients who were healthier to begin with may be the ones whose bodies can produce a fever, and they would recover better anyway.</div></div>
+    </div>
+    <div class="stack" style="flex:1;gap:18px">
+      <img class="img flat" src="assets/d-fever.jpg" alt="Fever causes better outcome" data-step="1">
+      <img class="img flat" src="assets/d-fever2.jpg" alt="Good condition causes fever and better outcome" data-step="2">
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-fever2" data-sec="cause">
+  <h2>Is fever good for us? Three kinds of evidence</h2>
+  <div class="stack" style="gap:12px">
+    <div class="st" style="font-size:23px"><i>1</i><div><b>Observation.</b> In hospitals some patients receive fever-reducing drugs and others do not, and those who receive them take longer to recover from viral infections. Yet doctors may give the drugs mainly to the sickest patients, so this comparison is unfair.</div></div>
+    <div class="st" data-step="1" style="font-size:23px"><i>2</i><div><b>A randomized trial.</b> With the patients’ consent, chance (like the toss of a coin) decides who receives the drug, so the two groups are alike in everything else. Such trials, done only for mild illnesses, showed that the drugs slow recovery and help the illness spread to others.</div></div>
+    <div class="st" data-step="2" style="font-size:23px"><i>3</i><div><b>Animal experiments.</b> Perhaps the drugs do harm in some other way. Scientists therefore cooled laboratory animals without any drugs, and the cooling had the same bad effect, so the lower temperature is what matters.</div></div>
+  </div>
+  <div class="callout" data-step="3" style="font-size:23px">An experiment changes one thing and keeps everything else equal. Historians cannot run experiments on the past, so we must be especially careful with every causal word we write.</div>
+</section>
+
+<!-- ═══════════ 4. Spurious correlations -->
+<section class="slide" id="s-missam" data-sec="spur">
+  <h2>Miss America and murders by hot objects</h2>
+  <p class="lead" style="font-size:21px;margin-bottom:10px">Tyler Vigen lets a computer compare thousands of statistical series and publishes the closest matches on his website <a href="https://www.tylervigen.com/spurious-correlations" target="_blank">Spurious Correlations</a>. In this chart the black line is the age of each year’s Miss America (left axis), and the grey line is the number of Americans murdered with steam, hot vapors and hot objects (right axis).</p>
+  <div class="two mid" style="gap:30px">
+    <img class="img flat" src="assets/missam.jpg" alt="Age of Miss America correlates with murders by steam" style="flex:none;height:300px;width:auto">
+    <img class="img flat" src="assets/missam-later.jpg" alt="The same series continued to 2016" style="flex:none;height:300px;width:auto" data-step="1">
+  </div>
+  <div class="callout" data-step="1" style="font-size:22px">Bergstrom and West continued both series into later years (right), and the correlation completely falls apart, as a coincidence should.</div>
+</section>
+
+<section class="slide" id="s-socio" data-sec="spur">
+  <h2>Sociology doctorates and deaths from anticoagulants</h2>
+  <div class="two mid" style="gap:28px">
+    <img class="img flat" src="assets/sociology.jpg" alt="Sociology doctorates and deaths caused by anticoagulants" style="flex:none;height:390px;width:auto">
+    <div class="stack" style="gap:14px">
+      <p class="lead" style="font-size:22px">Another chart of the same kind compares two American statistics: doctoral degrees awarded in sociology each year (black), and deaths caused by anticoagulants, which are drugs that stop the blood from clotting (grey).</p>
+      <img class="img" src="assets/thrombosis.jpg" alt="Thrombosis" style="width:150px;align-self:center">
+    </div>
+  </div>
+  <div class="callout" data-step="1" style="font-size:22px">Such pairs come from <b>data dredging</b>: one collects many series and lets the computer compare every series with every other one. One hundred series already give 4,950 pairs, and some of them will line up closely just by chance.</div>
+</section>
+
+<section class="slide" id="s-dredge" data-sec="spur">
+  <h2>Let us dredge: 100 random series</h2>
+  <p class="lead" style="font-size:21px;margin-bottom:6px">The computer has invented 100 series of twelve yearly values. Each series is a random walk: every year its value goes up or down by a random amount, so no series has anything to do with any other.</p>
+  <svg id="dredge-svg" class="chart" style="width:720px"></svg>
+  <div class="ctrl" style="justify-content:space-between;width:720px">
+    <span id="dredge-stat" class="statline"></span>
+    <button id="dredge-btn" class="btn" type="button">new random data (R)</button>
+  </div>
+  <div class="callout" data-step="1" style="font-size:21px;margin-top:8px">The computer has now compared all 4,950 pairs and shows the best match, which looks just as convincing as Vigen’s charts, although both lines are pure noise.</div>
+</section>
+
+<section class="slide" id="s-trends" data-sec="spur">
+  <h2>Any two rising trends are correlated</h2>
+  <div class="two" style="gap:26px">
+    <div class="stack" style="gap:8px"><img class="img flat" src="assets/autism.jpg" alt="Organic food sales and autism diagnoses"><p class="note" style="font-size:19px">A joke posted on Reddit compares American sales of organic food with the number of autism diagnoses (r = 0.9971). It mocks people who blame vaccines for autism because both rose at the same time.</p></div>
+    <div class="stack" style="gap:8px" data-step="1"><img class="img flat" src="assets/storks.jpg" alt="Brooding storks and newborn babies"><p class="note" style="font-size:19px">In 1988 a chemist published a similar joke in the journal Nature, “A New Parameter for Sex Education”: storks nesting in West Germany declined together with the number of babies born.</p></div>
+  </div>
+  <div class="callout" data-step="2" style="font-size:22px">Anything that grows steadily, such as the emails in an inbox, a child’s height or the year on the calendar, correlates with every other growing quantity.</div>
+</section>
+
+<section class="slide" id="s-dual" data-sec="spur">
+  <h2>Two y-axes: the designer decides where the lines meet</h2>
+  <p class="lead" style="font-size:21px;margin-bottom:6px">Two invented yearly series share one chart, each with its own vertical axis. The slider changes only the range of the right-hand axis, and the data stay the same.</p>
+  <svg id="dual-svg" class="chart" style="width:740px"></svg>
+  <div class="ctrl" style="width:740px"><span style="font-size:20px">from zero</span><input id="dual-k" type="range" min="0" max="1" step="0.01" value="0"><span style="font-size:20px">zoomed in</span><output id="dual-out" style="font-size:18px;min-width:190px"></output></div>
+  <div class="callout" data-step="1" style="font-size:23px;margin-top:8px">The data are invented and never change (<span id="dual-r"></span>). Only the range of the right axis moves, and with it our impression of a link. Vigen also smooths his lines with splines, which makes the match look even better.</div>
+</section>
+
+<!-- ═══════════ 5. Numbers and context -->
+
+<section class="slide" id="s-where" data-sec="num">
+  <h2>Where do numbers come from?</h2>
+  <div class="cards" style="margin-top:12px">
+    <div class="card" data-step="1"><h3>Counts</h3><p>The solar system had eight planets until Pluto was found in 1930, then nine, and since Pluto was reclassified in 2006, eight again. Even a simple count requires a definition of what we count.</p></div>
+    <div class="card" data-step="2"><h3>Samples</h3><p>Dutch men are said to average 183 cm, which researchers estimated by measuring a random sample of them. If we measured only basketball players, the sample would be biased.</p></div>
+    <div class="card" data-step="3"><h3>Models</h3><p>A police radar gun infers the speed of a car from the radio waves that bounce back from it. Numbers of whales are estimated from photographs of the markings on their tails.</p></div>
+  </div>
+  <div class="callout" data-step="4">For historians, the same question is source criticism: who counted, with what definition, and from which sample of the archive?</div>
+</section>
+
+<section class="slide" id="s-median" data-sec="num">
+  <h2>Choosing a summary statistic: mean or median?</h2>
+  <p class="lead" style="font-size:24px">Imagine a tax plan for 100 families: 99 of them get no tax cut at all, and one very rich family gets a cut of $400,000. Each dot below is one family, lined up from the smallest tax cut to the largest.</p>
+  <svg id="tax-svg" class="chart" style="width:900px;margin:2px 0"></svg>
+  <div class="vs">
+    <div data-step="1"><h3>Mean (the average)</h3>Add up all the tax cuts and divide the sum by the number of families: $400,000 ÷ 100 = <b>$4,000</b> per family.</div>
+    <div data-step="2"><h3>Median (the middle value)</h3>Line the families up from the smallest cut to the largest and take the family in the middle. Families 50 and 51 both get <b>$0</b>, so the median is $0.</div>
+  </div>
+  <div class="callout" data-step="3" style="font-size:23px">A politician can truthfully promise “an average saving of $4,000 per family”, while the typical family, the one in the middle of the income range, saves nothing. One extreme value pulls the mean far away from most families.</div>
+</section>
+
+<section class="slide" id="s-angels" data-sec="num">
+  <h2>The angels’ share: one loss, many numbers</h2>
+  <p class="lead" style="font-size:22px;margin-bottom:10px">Whisky matures for years in wooden barrels, and part of it slowly evaporates through the wood. Distillers call this loss the “angels’ share”, and Bergstrom and West list the many ways to report it.</p>
+  <div class="two" style="gap:26px">
+    <div class="stack" style="flex:1.4;gap:8px;font-size:22px;line-height:1.36">
+      <div data-step="1">About <b>440,000 barrels</b> of whisky evaporate in Scotland each year.</div>
+      <div data-step="2">That is about <b>29 million gallons</b> lost to the angels every year,</div>
+      <div data-step="3">or a loss of <b>150 million bottles</b> a year.</div>
+      <div data-step="4">The large Macallan distillery loses about <b>220,000 liters of pure alcohol</b> per year, a measure that leaves out the water.</div>
+      <div data-step="5">Pappy Van Winkle, an American bourbon aged for 23 years, loses <b>58 percent</b> of its initial volume,</div>
+      <div data-step="6">or <b>1.38 liters</b> for every liter bottled, which is <b>138 percent</b> of the final volume.</div>
+    </div>
+    <div class="stack" style="flex:1;gap:12px">
+      <img class="img" src="assets/distillery.jpg" alt="Copper stills in a distillery" style="height:170px;object-fit:cover">
+      <img class="img" src="assets/barrels.jpg" alt="Whisky barrels in a warehouse" style="height:170px;object-fit:cover">
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-angels2" data-sec="num">
+  <h2>58 percent or 138 percent?</h2>
+  <div class="two mid" style="gap:30px">
+    <svg id="angels-svg" class="chart" style="flex:none;width:520px"></svg>
+    <div class="stack">
+      <p class="lead" style="font-size:28px">Here is the same evaporation, divided by two different denominators.</p>
+      <div class="callout" data-step="3" style="font-size:27px">Divided by the starting volume, the loss is 58 percent. Divided by the volume bottled at the end, it is 138 percent and looks more than twice as large.</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-points" data-sec="num">
+  <h2>Percent or percentage points?</h2>
+  <div class="two mid" style="gap:30px">
+    <svg id="salestax-svg" class="chart" style="flex:none;width:400px"></svg>
+    <div class="stack" style="gap:18px">
+      <p class="lead" style="font-size:29px">On January 1 the sales tax rises from 4 percent to 6 percent.</p>
+      <div class="calc" data-step="1">6% − 4% = <span class="r">2 percentage points</span></div>
+      <div class="calc" data-step="2">(6 − 4) ÷ 4 = <span class="r">50 percent more tax</span></div>
+      <div class="callout" data-step="3" style="font-size:25px">Whoever wants the change to sound small says “two points”, and whoever wants it to sound large says “fifty percent”.</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-flu" data-sec="num">
+  <h2>“Only 1 less person per 100”</h2>
+  <div class="two mid" style="gap:26px">
+    <svg id="flu-svg" class="chart" style="flex:none;width:520px"></svg>
+    <div class="stack" style="gap:12px">
+      <p class="lead" style="font-size:22px">The flu vaccine is prepared months in advance for the virus strains that experts expect, and in some years a different strain spreads.</p>
+      <p class="lead" style="font-size:22px">A medical doctor quoted a review of vaccine studies on her website: in such mismatched years, 2 percent of unvaccinated adults and 1 percent of vaccinated adults caught the flu, “thus 1 less person per 100”.</p>
+      <div class="calc" data-step="1" style="font-size:22px">2% → 1% = <span class="r">1 point</span>, but <span class="r">half</span> the cases</div>
+      <div class="callout" data-step="2" style="font-size:21px;margin-top:0">She recommended her own “health tonic” instead. Seatbelts also lower the yearly risk of injury from about 2 to about 1 percent, and no doctor would recommend a tonic in their place.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 6. Targets, mathiness, zombie statistics -->
+<section class="slide" id="s-rats" data-sec="measure">
+  <h2>Hanoi, 1902: a bounty on rat tails</h2>
+  <div class="two" style="gap:30px">
+    <figure class="pic" style="flex:1.1"><img src="assets/hanoi.jpg" alt="Rue Paul Bert, Hanoi, French colonial postcard" style="filter:sepia(.2)"><figcaption>Rue Paul Bert in the French quarter of Hanoi (河內), around 1900</figcaption></figure>
+    <div class="stack" style="gap:13px">
+      <div class="st" style="font-size:24px"><i>1</i><div>The new sewers of the French quarter bred rats and spread plague.</div></div>
+      <div class="st" data-step="1" style="font-size:24px"><i>2</i><div>The colonial administration paid a small reward (a bounty) for every rat tail that people brought in as proof of a dead rat.</div></div>
+      <div class="st" data-step="2" style="font-size:24px"><i>3</i><div>Soon people saw rats without tails in the sewers: hunters cut off the tails and let the rats live, so that they would breed more tails.</div></div>
+      <div class="st" data-step="3" style="font-size:24px"><i>4</i><div>People imported rats from other cities and started farming them.</div></div>
+      <img src="assets/cent.png" alt="One cent coin, French Indochina, 1902" style="width:110px;align-self:flex-end" data-step="1">
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-goodhart" data-sec="measure">
+  <h2>Goodhart’s law</h2>
+  <div class="big-quote" style="font-size:40px;margin-top:4px">“When a measure becomes a target, it ceases to be a good measure.”<span class="src">The economist Charles Goodhart stated this law in 1975, and the anthropologist Marilyn Strathern gave it this short form.</span></div>
+  <div class="two mid" style="gap:30px;margin-top:16px" data-step="1">
+    <div style="flex:1.2"><svg id="class-svg" class="chart"></svg><div class="cap">class sizes after a ranking rewards classes under 20 (schematic)</div></div>
+    <p class="lead" style="flex:1;font-size:22px">The American magazine U.S. News &amp; World Report ranks universities, and one of its criteria is the share of classes with fewer than 20 students. Universities then capped many classes at 18 or 19 students.</p>
+  </div>
+</section>
+
+<section class="slide" id="s-math" data-sec="measure">
+  <h2>Mathiness: formulas that only look like math</h2>
+  <div class="two" style="gap:30px">
+    <div class="eqs" style="flex:1">
+      <img src="assets/eq-vmmc.jpg" alt="Q = A × (O + S) / W" style="height:92px">
+      <img src="assets/eq-alt1.jpg" alt="alternative formula 1" data-step="2">
+      <img src="assets/eq-alt2.jpg" alt="alternative formula 2" data-step="2">
+      <img src="assets/eq-alt3.jpg" alt="alternative formula 3" data-step="2">
+    </div>
+    <div class="stack" style="flex:1;gap:14px">
+      <p class="lead" style="font-size:23px">This “Quality Equation” comes from the Virginia Mason Medical Center, a hospital in Seattle. It defines the quality of patient care (Q) by its appropriateness (A), outcomes (O), service (S) and waste (W).</p>
+      <p class="lead" data-step="1" style="font-size:23px">How would one measure “appropriateness”, and in which units would we measure it?</p>
+      <div class="callout" data-step="2" style="font-size:22px;margin-top:0">The three formulas below it say the same thing: quality rises with A, O and S and falls with W. Unless we can explain why this formula is the right one, a table of plus and minus signs would be more honest.</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-zombie" data-sec="measure">
+  <h2>Zombie statistics: “50 percent of papers are never read”</h2>
+  <p class="lead" style="font-size:22px;margin-bottom:10px">Many people repeat that half of all scientific articles are never read by anyone. The management professor Arthur Jago tried to find where this number came from, following each citation back to its source.</p>
+  <div class="two" style="gap:30px">
+    <div class="chain" style="flex:none;width:430px">
+      <div class="lk">Chronicle of Higher Education<small>no citation</small></div><span class="ar">↓</span>
+      <div class="lk" data-step="1">Smithsonian magazine<small>wrong citation</small></div><span class="ar" data-step="1">↓</span>
+      <div class="lk" data-step="2">Physics World, 2007<small>added by an editor</small></div><span class="ar" data-step="2">↓</span>
+      <div class="lk" data-step="3">course notes, 2001<small>“whether I cross-checked them … I doubt”</small></div><span class="ar" data-step="4">↓</span>
+      <div class="lk end" data-step="4">Science, 1990 and 1991<small>“uncited after four years”</small></div>
+    </div>
+    <div class="stack" data-step="5">
+      <div class="callout" style="font-size:22px;margin-top:0">The articles in Science said <b>uncited</b>, which is different from unread, and only after four years. They counted citations in one database, and they included book reviews, obituaries and corrections.</div>
+      <div class="callout" style="font-size:22px;margin-top:0">Zombie statistics are “quoted so often that they simply won’t die”. Before you repeat a number, follow its citations back to where it was first measured.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 7. Group exercise -->
+<section class="slide" id="s-ex-task" data-sec="ex">
+  <h2>Group exercise: call bullshit</h2>
+  <div class="two" style="gap:34px">
+    <div class="steps" style="flex:1.5;gap:14px">
+      <div class="st" style="font-size:26px"><i>1</i><div>Each group takes the example with its number on the next slide.</div></div>
+      <div class="st" style="font-size:26px"><i>2</i><div>What is <b>true</b> in the claim, and what impression does it try to create?</div></div>
+      <div class="st" style="font-size:26px"><i>3</i><div>Which <b>comparison, baseline or denominator</b> is missing? Look the missing number up, or estimate it.</div></div>
+      <div class="st" style="font-size:26px"><i>4</i><div>Rewrite the claim as one <b>honest sentence</b>, and sketch a chart that shows the context.</div></div>
+      <div class="st" style="font-size:26px"><i>5</i><div>If you have time, bring your own example: a number or a chart from a newspaper, a museum label or a published history, in English or in Chinese.</div></div>
+    </div>
+    <div class="stack" style="flex:.8;align-items:center">
+      <img class="img" src="assets/cover.jpg" alt="Calling Bullshit" style="width:190px">
+      <div class="timer" id="timer" title="Click to start or stop">15:00</div>
+      <div class="cap">click the clock to start; each group presents for 2 minutes</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-ex" data-sec="ex">
+  <h2>Other examples from Calling Bullshit</h2>
+  <div class="exgrid">
+    <div class="ex"><span class="gn">Group 1</span>The box of Hershey’s Whoppers (chocolate-covered malted milk balls): “25% Less Fat* Than the Average of the Leading Chocolate Candy Brands.”</div>
+    <div class="ex"><span class="gn">Group 2</span>A packet of Nestlé instant hot cocoa promises a drink that is “99.9% caffeine-free.”</div>
+    <div class="ex"><span class="gn">Group 3</span>Breitbart, a news website: 2,139 people protected by DACA, a program for undocumented immigrants brought to the US as children, had been convicted or accused of crimes against Americans.</div>
+    <div class="ex"><span class="gn">Group 4</span>A Google vice president, 2017: “a small set of queries in our daily traffic (around 0.25 percent), have been returning offensive or clearly misleading content.”</div>
+    <div class="ex"><span class="gn">Group 5</span>One bitcoin was worth $19,211 on 17 December 2017 and $12,609 thirteen days later. Did it lose 34 percent, or was it overvalued by 52 percent?</div>
+    <div class="ex"><span class="gn">Group 6</span>A 2018 study in the medical journal The Lancet: one drink a day increases the risk of alcohol-related health problems by 0.5%, compared with not drinking at all.</div>
+    <div class="ex" style="grid-column:1 / span 2"><span class="gn">Group 7</span>Between 2000 and 2005, the share of African Americans among all people held in US jails fell from 41.3 percent to 38.9 percent.</div>
+  </div>
+</section>
+
+<section class="slide" id="s-d1" data-sec="ex">
+  <div class="exhead"><span class="exnum">1</span><h2>25% less fat</h2></div>
+  <div class="two mid" style="gap:30px">
+    <svg id="d-fat" class="chart" style="flex:none;width:420px"></svg>
+    <div class="stack" style="gap:14px">
+      <div class="claim">The small print: “5 grams of fat per 30 gram serving compared to 7 grams of fat in the average of the leading chocolate candy brands.”</div>
+      <div class="callout" data-step="1" style="font-size:24px;margin-top:0">Which brands are averaged? Are malted milk balls compared with solid chocolate bars? And what about the sugar? Bergstrom and West call a figure like this one “meaningless numerosity”.</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-d2" data-sec="ex">
+  <div class="exhead"><span class="exnum">2</span><h2>99.9% caffeine-free</h2></div>
+  <div class="two mid" style="gap:30px">
+    <svg id="d-caf" class="chart" style="flex:none;width:420px"></svg>
+    <div class="stack" style="gap:14px">
+      <div class="calc" style="font-size:22px">A large Starbucks coffee (20 ounces) contains 415 milligrams of caffeine, which is about 0.075% of its weight, so it is also <span class="r">99.9% caffeine-free</span>.</div>
+      <div class="callout" data-step="1" style="font-size:24px;margin-top:0">Strong coffee could carry the same label, so an honest label would allow a comparison: “about one eighth of the caffeine of a cup of coffee”.</div>
+    </div>
+  </div>
+  <p class="note" style="font-size:16px">Caffeine in a cup of 8 ounces (about 240 milliliters): cocoa about 20 milligrams, coffee about 166 milligrams.</p>
+</section>
+
+<section class="slide" id="s-d3" data-sec="ex">
+  <div class="exhead"><span class="exnum">3</span><h2>2,139 people protected by DACA</h2></div>
+  <svg id="d-daca" class="chart" style="width:800px"></svg>
+  <div class="callout" data-step="1" style="font-size:24px">Nearly 800,000 people received DACA status at some point, so 2,139 is about <b>0.3 percent</b> of them, fewer than 1 in 300. A raw total without its denominator makes a small proportion look large.</div>
+</section>
+
+<section class="slide" id="s-d4" data-sec="ex">
+  <div class="exhead"><span class="exnum">4</span><h2>Google: “around 0.25 percent”</h2></div>
+  <div class="vs" style="margin-top:14px">
+    <div style="text-align:center"><h3>one query in 400</h3><p style="font-size:64px;font-family:var(--serif);color:var(--green)">0.25%</p>the system seems sound</div>
+    <div data-step="1" style="text-align:center"><h3>queries per day</h3><p style="font-size:64px;font-family:var(--serif);color:var(--seal)">13,750,000</p>0.25% of about 5.5 billion daily searches</div>
+  </div>
+  <div class="callout" data-step="2" style="font-size:24px">Notice also the irrelevant large number placed next to the small one: “hundreds of billions of pages in our index” tells us nothing about the searches.</div>
+</section>
+
+<section class="slide" id="s-d5" data-sec="ex">
+  <div class="exhead"><span class="exnum">5</span><h2>Bitcoin: 34 or 52 percent?</h2></div>
+  <div class="two mid" style="gap:30px">
+    <svg id="d-btc" class="chart" style="flex:none;width:420px"></svg>
+    <div class="stack" style="gap:14px">
+      <div class="calc" style="font-size:24px">19,211 − 12,609 = 6,602<br>6,602 ÷ 19,211 = <span class="r">34%</span><br>6,602 ÷ 12,609 = <span class="r">52%</span></div>
+      <div class="callout" data-step="1" style="font-size:24px;margin-top:0">Both numbers are correct: a <b>loss</b> is measured from the starting value (34%), while <b>overvalued</b> is measured from our best current estimate of the value (52%), so we always ask “percent of what?”</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-d6" data-sec="ex">
+  <div class="exhead"><span class="exnum">6</span><h2>One drink a day: +0.5%</h2></div>
+  <div class="two mid" style="gap:26px">
+    <div style="flex:none;width:540px"><svg id="d-alc" class="chart"></svg><div class="cap">relative risk of alcohol-related illness, compared with not drinking</div></div>
+    <div class="stack" style="gap:12px">
+      <div class="callout" data-step="1" style="font-size:23px;margin-top:0">A <b>relative risk</b> compares two groups: 1.005 means that daily drinkers get these illnesses 1.005 times as often as non-drinkers. Fewer than 1 percent of non-drinkers get them in a year, so the 0.5% increase means about <b>4 extra cases per 100,000</b> people.</div>
+      <div class="callout" data-step="2" style="font-size:23px;margin-top:0">The statistician David Spiegelhalter calculated that 25,000 people would drink 400,000 bottles of gin in a year to cause one extra case. The risk does rise quickly for people who have more drinks a day.</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-d7" data-sec="ex">
+  <div class="exhead"><span class="exnum">7</span><h2>Jail population: 41.3% → 38.9%</h2></div>
+  <div class="two mid" style="gap:30px">
+    <svg id="d-jail" class="chart" style="flex:none;width:420px"></svg>
+    <div class="stack" style="gap:14px">
+      <p class="lead" style="font-size:25px">Change in the number of people in US jails, 2000 to 2005.</p>
+      <div class="callout" data-step="1" style="font-size:24px;margin-top:0">More African Americans were in jail than ever before, but the total grew even faster. <b>Changing denominators obscure changes in numerators.</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 8. In our own research -->
+<section class="slide" id="s-shuo" data-sec="dh">
+  <h2>Counting words: 說 in two documents</h2>
+  <div class="two mid" style="gap:30px">
+    <div class="stack" style="gap:12px;flex:1.1">
+      <div class="calc" style="font-size:25px">Document A: 說 appears 11 times<br>Document B: 說 appears 13 times</div>
+      <div class="claim" style="font-size:25px"><b>Thesis</b>: both documents are focused on dialogues.</div>
+      <div class="calc" data-step="1" style="font-size:24px">A has <span class="r">500</span> words, B has <span class="r">10,000,000</span> words<br>11 ÷ 500 = 2.2% &nbsp;·&nbsp; 13 ÷ 10,000,000 = 0.00013%</div>
+      <div class="callout" data-step="2" style="font-size:23px;margin-top:0">We need to <b>normalize</b>, that is, divide by the total number of words. Document A is probably full of dialogue, and Document B is not.</div>
+    </div>
+    <svg id="ss-svg" class="chart" style="flex:none;width:430px" data-step="1"></svg>
+  </div>
+</section>
+
+<section class="slide" id="s-colloc" data-sec="dh">
+  <h2>Collocations: a tiny <i>p</i> value from one example</h2>
+  <p class="lead" style="font-size:23px;margin-bottom:10px">A collocation test (Week 4) checks whether two words occur together more often than chance would predict, and a small <i>p</i> value is usually read as strong evidence of a real link.</p>
+  <div class="claim" style="font-size:27px">經濟 is correlated with 香港 in my dataset (<i>p</i> = 0.000000013).<br><b>Thesis</b>: these two words are statistically significant collocates.</div>
+  <div class="two mid" style="gap:30px;margin-top:20px" data-step="1">
+    <svg class="chart" viewBox="0 0 420 170" style="flex:none;width:420px">
+      <rect x="10" y="20" width="400" height="130" rx="8" fill="#fffdf8" stroke="#e4dccd"/>
+      <text x="210" y="95" text-anchor="middle" font-size="34" fill="#26221d" font-family="Songti TC, serif">……<tspan fill="#b03a2e" font-weight="700">香港經濟</tspan>……</text>
+      <text x="210" y="136" text-anchor="middle" font-size="18" fill="#7a7166">the only occurrence of each word</text>
+    </svg>
+    <div class="callout" style="font-size:26px;margin-top:0">Both 經濟 and 香港 appear only <b>once</b> in the entire document. They do appear together, but one co-occurrence tells us nothing reliable about this document.</div>
+  </div>
+</section>
+
+<section class="slide" id="s-topic" data-sec="dh">
+  <h2>Topic models: is document 4324 about war?</h2>
+  <p class="lead" style="font-size:23px;margin-bottom:10px">A topic model (Week 7) describes every document as a mixture of topics, where each topic is a group of words that often occur together.</p>
+  <div class="claim" style="font-size:26px">Topic 34 is about war (武器、戰爭、戰役、殺死 …), and among all the documents in our collection, document 4324 ranks 100th by its share of topic 34.<br><b>Thesis</b>: document 4324 is about war.</div>
+  <div data-step="1" style="margin-top:18px">
+    <svg id="topic-svg" class="chart"></svg>
+    <div class="callout" style="font-size:26px">Document 4324 contains many topics, and topic 34 makes up only <b>9 percent</b> of it. Check the proportion, then go back and read the document itself.</div>
+  </div>
+</section>
+
+<section class="slide" id="s-net" data-sec="dh">
+  <h2>Networks: the best connected, or the best documented?</h2>
+  <div class="two mid" style="gap:30px">
+    <div class="stack" style="flex:1.3;gap:14px">
+      <div class="claim" style="font-size:24px">In our network of Song officials, built from the China Biographical Database (CBDB), one man has by far the most connections (the highest degree centrality).<br><b>Thesis</b>: he was the most influential official of his time.</div>
+      <div class="callout" data-step="1" style="font-size:22px;margin-top:0">CBDB records only the relationships that surviving sources mention. Famous men left collected works, letters and biographies, so their links were recorded, while many other people appear once or never. Centrality may partly measure how much was written about someone.</div>
+      <div class="callout" data-step="2" style="font-size:22px;margin-top:0">Check how many sources stand behind each person, and compare people who are equally well documented.</div>
+    </div>
+    <svg class="chart" viewBox="0 0 380 360" style="flex:1">
+      <g stroke="#cfc4b2" stroke-width="2">
+        <line x1="190" y1="170" x2="80" y2="70"/><line x1="190" y1="170" x2="190" y2="40"/><line x1="190" y1="170" x2="300" y2="70"/><line x1="190" y1="170" x2="340" y2="170"/><line x1="190" y1="170" x2="300" y2="280"/><line x1="190" y1="170" x2="190" y2="320"/><line x1="190" y1="170" x2="80" y2="280"/><line x1="190" y1="170" x2="40" y2="170"/><line x1="80" y1="70" x2="40" y2="170"/><line x1="300" y1="280" x2="340" y2="170"/>
+      </g>
+      <g fill="#b9ae9c"><circle cx="80" cy="70" r="11"/><circle cx="190" cy="40" r="11"/><circle cx="300" cy="70" r="11"/><circle cx="340" cy="170" r="11"/><circle cx="300" cy="280" r="11"/><circle cx="190" cy="320" r="11"/><circle cx="80" cy="280" r="11"/><circle cx="40" cy="170" r="11"/></g>
+      <circle cx="190" cy="170" r="30" fill="#b03a2e"/>
+      <g fill="#e4dccd" data-step="1"><circle cx="355" cy="320" r="8"/><circle cx="30" cy="330" r="8"/><circle cx="355" cy="30" r="8"/><circle cx="25" cy="30" r="8"/></g>
+      <text x="190" y="356" text-anchor="middle" font-size="16" fill="#7a7166" data-step="1">pale dots: people the sources barely mention</text>
+    </svg>
+  </div>
+</section>
+
+<section class="slide" id="s-ocr" data-sec="dh">
+  <h2>OCR: a rising word, or better print?</h2>
+  <div class="two mid" style="gap:30px">
+    <div class="stack" style="flex:1.3;gap:14px">
+      <div class="claim" style="font-size:24px">In our OCR of a Shanghai newspaper, the word 革命 appears three times as often per issue after 1920 as before.<br><b>Thesis</b>: talk of revolution grew sharply in the 1920s.</div>
+      <div class="callout" data-step="1" style="font-size:22px;margin-top:0">Older issues are often printed on worse paper and survive in worse condition, so OCR misreads more characters there, and a misread 革命 is never counted. The archive may also hold more issues, or longer ones, for the later years.</div>
+      <div class="callout" data-step="2" style="font-size:22px;margin-top:0">Measure the character error rate for each period against a hand-corrected sample, and count 革命 per 10,000 characters instead of per issue.</div>
+    </div>
+    <svg class="chart" viewBox="0 0 380 330" style="flex:1">
+      <line x1="30" y1="270" x2="360" y2="270" stroke="#26221d" stroke-width="1.5"/>
+      <rect x="60" y="210" width="90" height="60" fill="#b9ae9c" rx="3"/><rect x="230" y="90" width="90" height="180" fill="#b03a2e" rx="3"/>
+      <text x="105" y="200" text-anchor="middle" font-size="20" font-weight="600">1×</text><text x="275" y="80" text-anchor="middle" font-size="20" font-weight="600" fill="#b03a2e">3×</text>
+      <text x="105" y="296" text-anchor="middle" font-size="18">1910–1919</text><text x="275" y="296" text-anchor="middle" font-size="18">1920–1929</text>
+      <g data-step="1"><text x="105" y="322" text-anchor="middle" font-size="16" fill="#7a7166">error rate 15%?</text><text x="275" y="322" text-anchor="middle" font-size="16" fill="#7a7166">error rate 3%?</text></g>
+      <text x="190" y="24" text-anchor="middle" font-size="16" fill="#7a7166">革命 per issue (invented numbers)</text>
+    </svg>
+  </div>
+</section>
+
+<section class="slide" id="s-vec" data-sec="dh">
+  <h2>Word vectors: what are the nearest neighbors worth?</h2>
+  <div class="two mid" style="gap:30px">
+    <div class="stack" style="flex:1.3;gap:14px">
+      <div class="claim" style="font-size:24px">In word vectors trained on our corpus of Republican-era magazines, the nearest neighbor of 女 is 家.<br><b>Thesis</b>: these writers tied women to the home.</div>
+      <div class="callout" data-step="1" style="font-size:22px;margin-top:0">Vectors trained on a small corpus are unstable: train the same model again with a different random start, and the list of neighbors changes. A claim also needs a comparison: is 家 equally close to 男?</div>
+      <div class="callout" data-step="2" style="font-size:22px;margin-top:0">Train several models, keep only the neighbors that appear every time, compare 女 with 男, and then read the passages where 女 and 家 occur together.</div>
+    </div>
+    <table class="dt" style="flex:none;font-size:24px">
+      <thead><tr><th>rank</th><th>run 1</th><th data-step="1">run 2</th><th data-step="1">男, run 1</th></tr></thead>
+      <tbody>
+        <tr><td class="num">1</td><td class="z" style="color:var(--seal);font-weight:600">家</td><td class="z" data-step="1">學</td><td class="z" data-step="1">家</td></tr>
+        <tr><td class="num">2</td><td class="z">婦</td><td class="z" data-step="1">婦</td><td class="z" data-step="1">子</td></tr>
+        <tr><td class="num">3</td><td class="z">母</td><td class="z" data-step="1">工</td><td class="z" data-step="1">人</td></tr>
+        <tr><td class="num">4</td><td class="z">妻</td><td class="z" data-step="1">家</td><td class="z" data-step="1">學</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note" style="font-size:15px">Invented neighbor lists, for illustration.</p>
+</section>
+
+<section class="slide" id="s-llmx" data-sec="dh">
+  <h2>Extraction with a language model: whose facts are these?</h2>
+  <div class="two mid" style="gap:30px">
+    <div class="stack" style="flex:1.3;gap:14px">
+      <div class="claim" style="font-size:24px">A language model extracted birthplaces from 500 short biographies, and 40 percent of the people were born in Zhejiang.<br><b>Thesis</b>: Zhejiang produced the most reformers.</div>
+      <div class="callout" data-step="1" style="font-size:22px;margin-top:0">As with Qiu Jin in Week 11, the model may write down what it knows from its training data and leave out what the paragraph says, or confuse a birthplace with an ancestral home (祖籍). And our 500 biographies may themselves be a selection of famous people.</div>
+      <div class="callout" data-step="2" style="font-size:22px;margin-top:0">Check a random sample of the records by hand, report how many values were wrong or invented, and say how the 500 people were chosen.</div>
+    </div>
+    <div class="record" style="flex:none;width:360px">
+      <div class="f"><span>name</span><span class="zv">秋瑾</span></div>
+      <div class="f"><span>birth_year</span>1875</div>
+      <div class="f" data-step="1"><span>birthplace</span><span class="zv" style="color:var(--seal)">廈門</span></div>
+      <div class="f" data-step="1" style="font-size:18px;color:var(--mute)">not in the paragraph, which says only 祖籍浙江紹興</div>
+    </div>
+  </div>
+</section>
+
+
+<section class="slide" id="s-charts" data-sec="dh">
+  <h2>Before you put a chart in your final project</h2>
+  <div class="two" style="gap:30px">
+    <div class="steps" style="flex:1.6;gap:12px">
+      <div class="st" style="font-size:24px"><i>1</i><div>Are the counts <b>normalized</b> by the size of each document, year or collection?</div></div>
+      <div class="st" data-step="1" style="font-size:24px"><i>2</i><div>Does the chart or its caption imply a <b>cause</b>? Which common causes or chance could explain the pattern?</div></div>
+      <div class="st" data-step="2" style="font-size:24px"><i>3</i><div>How many comparisons did I try before I found this one (<b>dredging</b>)?</div></div>
+      <div class="st" data-step="3" style="font-size:24px"><i>4</i><div>Do the <b>axes</b> start at zero, and would two separate y-axes exaggerate the match?</div></div>
+      <div class="st" data-step="4" style="font-size:24px"><i>5</i><div>Can a reader see the <b>denominator</b>, the baseline and the source of every number?</div></div>
+    </div>
+    <img class="img flat" src="assets/sociology.jpg" alt="Sociology doctorates chart" style="flex:1;align-self:center">
+  </div>
+</section>
+
+<!-- ═══════════ 9. Summary -->
+<section class="slide" id="s-sum" data-sec="sum">
+  <h2>Summary</h2>
+  <div class="two" style="gap:30px">
+    <div class="steps" style="gap:20px;margin-top:10px;flex:1.7">
+      <div class="st" data-step="1"><i>1</i><div>A correlation allows several causal stories: A causes B, B causes A, a common cause, or chance.</div></div>
+      <div class="st" data-step="2"><i>2</i><div>Search through enough data, and some series will match perfectly by chance.</div></div>
+      <div class="st" data-step="3"><i>3</i><div>A correct number can still mislead without its context: ask “percent of what?”</div></div>
+      <div class="st" data-step="4"><i>4</i><div>Measures that become targets, mathiness and zombie statistics need the same doubt.</div></div>
+    </div>
+    <img class="img" src="assets/stork.jpg" alt="A stork bringing a baby" style="flex:1;align-self:center;max-width:300px">
+  </div>
+</section>
+
+<div id="side"></div>
+<div id="bar"></div>
+<div id="num"></div>
+</div>
+<script src="slides.js"></script>
+<script src="deck.js"></script>
+<script src="fit.js"></script>
+<script>
+/* exercise timer: click to start / pause, double-click to reset */
+(function () {
+  const t = document.getElementById('timer'); if (!t) return;
+  let left = 15 * 60, id = null;
+  const show = () => { t.textContent = String(Math.floor(left / 60)).padStart(2, '0') + ':' + String(left % 60).padStart(2, '0'); };
+  t.addEventListener('click', e => { e.stopPropagation(); if (id) { clearInterval(id); id = null; } else id = setInterval(() => { if (left > 0) { left--; show(); } else { clearInterval(id); id = null; } }, 1000); });
+  t.addEventListener('dblclick', e => { e.stopPropagation(); clearInterval(id); id = null; left = 15 * 60; show(); });
+})();
+</script>
+</body>
+</html>
