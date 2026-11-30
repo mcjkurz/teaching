@@ -6,7 +6,7 @@ window.SECTIONS = [
   { id: 'cause',   zh: '從相關到因果',     en: 'From correlation to causation' },
   { id: 'spur',    zh: '虛假相關',         en: 'Spurious correlations' },
   { id: 'num',     zh: '數字與語境',       en: 'Numbers and context' },
-  { id: 'measure', zh: '指標、公式、殭屍數字', en: 'Targets, mathiness, zombies' },
+  { id: 'measure', zh: '指標與公式', en: 'Targets and mathiness' },
   { id: 'ex',      zh: '小組練習',         en: 'Group exercise' },
   { id: 'dh',      zh: '在我們自己的研究中', en: 'In our own research' },
   { id: 'sum',     zh: '總結',             en: 'Summary' }
