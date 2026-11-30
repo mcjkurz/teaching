@@ -220,3 +220,7 @@ pre.code, pre.term { font-family: var(--mono), var(--cjk); }
 .chain .ar { color: var(--seal); font-size: 24px; text-align: center; line-height: 1.1; }
 .eqs { display: flex; flex-direction: column; gap: 6px; align-items: center; }
 .eqs img { height: 74px; }
+/* laser pointer (L) */
+body.laser, body.laser * { cursor: none !important; }
+#laser { position: fixed; left: 0; top: 0; width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; background: radial-gradient(circle, #ff3b2f 0 45%, rgba(255, 40, 30, .35) 60%, rgba(255, 40, 30, 0) 72%); box-shadow: 0 0 14px 4px rgba(255, 40, 30, .45); pointer-events: none; z-index: 1000; display: none; }
+body.laser #laser { display: block; }

@@ -19,7 +19,7 @@
     <figure><img src="assets/cover.jpg" alt="Calling Bullshit, book cover">Bergstrom &amp; West</figure>
     <figure><img src="assets/storks.jpg" alt="Storks and babies chart">storks and babies</figure>
   </div>
-  <div class="hint">DHG 502 Digital Approaches in Historical Research · Week 12 &nbsp;·&nbsp; <kbd>←</kbd> <kbd>→</kbd> navigate &nbsp;·&nbsp; <kbd>1</kbd>–<kbd>9</kbd> sections &nbsp;·&nbsp; <kbd>F</kbd> fullscreen</div>
+  <div class="hint">DHG 502 Digital Approaches in Historical Research · Week 12 &nbsp;·&nbsp; <kbd>←</kbd> <kbd>→</kbd> navigate &nbsp;·&nbsp; <kbd>1</kbd>–<kbd>9</kbd> sections &nbsp;·&nbsp; <kbd>F</kbd> fullscreen &nbsp;·&nbsp; <kbd>L</kbd> laser pointer</div>
 </section>
 
 <!-- ═══════════ 1. What is bullshit? -->
@@ -730,6 +730,19 @@
 <script src="slides.js"></script>
 <script src="deck.js"></script>
 <script src="fit.js"></script>
+<div id="laser"></div>
+<script>
+/* L toggles a red laser pointer in place of the mouse cursor */
+(function () {
+  const dot = document.getElementById('laser');
+  addEventListener('mousemove', e => { dot.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`; });
+  addEventListener('keydown', e => {
+    if (e.target && e.target.tagName === 'INPUT') return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === 'l' || e.key === 'L') { document.body.classList.toggle('laser'); e.preventDefault(); }
+  });
+})();
+</script>
 <script>
 /* exercise timer: click to start / pause, double-click to reset */
 (function () {
