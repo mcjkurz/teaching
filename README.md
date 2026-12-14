@@ -39,6 +39,11 @@ Index: https://mcjkurz.github.io/teaching/visualizations/
 - Shows how temperature affects probability distributions in language models
 - Interactive temperature slider with real-time updates
 
+### Clock Arithmetic: How a Neural Network Learns to Add
+- **Demo**: https://mcjkurz.github.io/teaching/visualizations/modular-addition.html
+- Trains a small network on (a + b) mod 59 in the browser; half of the pairs are held out as a test set
+- Shows the network's structure with live values, train/test curves (grokking), and a PCA view in which the number embeddings form circles
+
 ### The XOR Problem
 - **Demo**: https://mcjkurz.github.io/teaching/visualizations/xor-problem.html
 - Demonstrates why neural networks need hidden layers
