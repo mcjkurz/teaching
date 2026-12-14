@@ -10,7 +10,8 @@
     };
     const NPC = 8;            // principal components computed
     const EVAL_EVERY = 20;    // steps between full train/test evaluations
-    const CLEAN = 0.9;        // share of consistent "+1" moves needed to call it a circle
+    const CLEAN = 0.6;        // share of the spread explained by one rotation needed to call it a circle
+    const SHARP = 0.85;       // above this the circle is clean, below it is blurred by another one
     const FONT = "'Segoe UI', Tahoma, Geneva, Verdana, sans-serif";
 
     let net, history, running = false;
@@ -142,7 +143,7 @@
     // ---------- training curves ----------
     function lineChart(canvas, keys, { log = false, yMin, yMax, fmt }) {
         const { ctx, w, h } = ctx2d(canvas);
-        const m = { l: 42, r: 10, t: 8, b: 30 };
+        const m = { l: 42, r: 22, t: 8, b: 30 };
         const pw = w - m.l - m.r, ph = h - m.t - m.b;
         const xMax = Math.max(100, history[history.length - 1].step);
         const tf = log ? (v) => Math.log10(Math.max(v, 1e-6)) : (v) => v;
@@ -309,7 +310,8 @@
         el.innerHTML = `
             <p class="big">The numbers sit on a <b>circle</b>.</p>
             <p>Going clockwise from 0: <b>${seq}, …</b><br>Each number is the one before it <b class="hl">+ ${st}</b>${st > 1 ? ` (wrapping around past ${P - 1})` : ''}. So <b>${st}</b> is the step: adding ${st} moves you one seat.</p>
-            <p>Adding <b>1</b> moves you <b class="hl">${p1}</b> seat${p1 === 1 ? '' : 's'} clockwise, from any number. Adding <i>k</i> moves you ${p1} × <i>k</i> seats, minus ${P} for each full lap.</p>`;
+            <p>Adding <b>1</b> moves you <b class="hl">${p1}</b> seat${p1 === 1 ? '' : 's'} clockwise, from any number. Adding <i>k</i> moves you ${p1} × <i>k</i> seats, minus ${P} for each full lap.</p>`
+            + (circle.consistency < SHARP ? '<p class="hint">This view still mixes in a bit of another circle, so a few dots are out of place. It gets cleaner with more training.</p>' : '');
     }
 
     // ---------- add on the circle ----------
