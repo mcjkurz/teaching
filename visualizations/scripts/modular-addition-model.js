@@ -412,47 +412,44 @@
     };
   }
 
-  // Reads the order of the numbers around the origin in a 2-D projection.
-  // Angles are measured clockwise as drawn on screen (x right, y up in data = up on screen).
-  // seatOf[n] = how many seats clockwise from number 0 the number n sits.
-  // step      = the number you add to move one seat clockwise (the most common value).
-  // plusOne   = how many seats clockwise adding 1 moves you (the most common value).
-  // consistency = fraction of numbers for which "+1 moves plusOne seats" holds exactly.
+  // Reads the circle (if any) in a 2-D projection of the P number embeddings.
+  // Each number n is treated as the point z_n = x_n + i·y_n, using screen orientation
+  // (y pointing down), so that increasing angle means clockwise on screen.
+  // If the numbers sit on a circle where adding 1 moves you s seats clockwise,
+  // then z_n ≈ r·exp(i·(φ + 2π·s·n/P)): a single Fourier frequency s dominates.
+  //   plusOne     = s, the number of seats clockwise that "+1" moves you
+  //   step        = the number you add to move exactly one seat (s⁻¹ mod P)
+  //   seatOf[n]   = s·n mod P, seats clockwise from 0;  numberAt is its inverse
+  //   consistency = share of the points' spread explained by that one rotation (0…1)
   function analyzeCircle(proj, k, ix, iy, P) {
-    const ang = new Float64Array(P), rad = new Float64Array(P);
+    const xs = new Float64Array(P), ys = new Float64Array(P), ang = new Float64Array(P);
+    let mr = 0;
     for (let n = 0; n < P; n++) {
-      const x = proj[n * k + ix], y = proj[n * k + iy];
-      ang[n] = Math.atan2(-y, x); // clockwise on screen
-      rad[n] = Math.hypot(x, y);
+      xs[n] = proj[n * k + ix];
+      ys[n] = -proj[n * k + iy];
+      ang[n] = Math.atan2(ys[n], xs[n]);
+      mr += Math.hypot(xs[n], ys[n]) / P;
     }
-    const order = Array.from({ length: P }, (_, i) => i).sort((i, j) => ang[i] - ang[j]);
-    const pos = new Int32Array(P);
-    order.forEach((n, i) => (pos[n] = i));
+    let best = 1, bestPow = -1, total = 0;
+    for (let f = 0; f < P; f++) {
+      let re = 0, im = 0;
+      for (let n = 0; n < P; n++) {
+        const t = (-2 * Math.PI * f * n) / P, c = Math.cos(t), s = Math.sin(t);
+        re += xs[n] * c - ys[n] * s;
+        im += xs[n] * s + ys[n] * c;
+      }
+      const pw = re * re + im * im;
+      total += pw;
+      if (f > 0 && pw > bestPow) { bestPow = pw; best = f; }
+    }
     const seatOf = new Int32Array(P), numberAt = new Int32Array(P);
-    for (let n = 0; n < P; n++) {
-      seatOf[n] = (pos[n] - pos[0] + P) % P;
-      numberAt[seatOf[n]] = n;
-    }
-    const mode = (vals) => {
-      const cnt = new Map();
-      for (const v of vals) cnt.set(v, (cnt.get(v) || 0) + 1);
-      let best = 0, bc = -1;
-      for (const [v, c] of cnt) if (c > bc) { bc = c; best = v; }
-      return { value: best, share: bc / vals.length };
-    };
-    const plus = [], steps = [];
-    for (let n = 0; n < P; n++) {
-      plus.push((seatOf[(n + 1) % P] - seatOf[n] + P) % P);
-      steps.push((numberAt[(seatOf[n] + 1) % P] - n + P) % P);
-    }
-    const p1 = mode(plus), st = mode(steps);
-    const meanR = rad.reduce((a, b) => a + b, 0) / P;
-    const sdR = Math.sqrt(rad.reduce((a, b) => a + (b - meanR) ** 2, 0) / P);
+    for (let n = 0; n < P; n++) { seatOf[n] = (best * n) % P; numberAt[seatOf[n]] = n; }
+    let step = 1;
+    for (let m = 1; m < P; m++) if ((best * m) % P === 1) { step = m; break; }
     return {
-      seatOf, numberAt, angles: ang, meanRadius: meanR,
-      plusOne: p1.value, step: st.value,
-      consistency: Math.min(p1.share, st.share),
-      roundness: meanR ? 1 - sdR / meanR : 0,
+      seatOf, numberAt, angles: ang, meanRadius: mr,
+      plusOne: best, step,
+      consistency: total > 0 ? bestPow / total : 0,
     };
   }
 
