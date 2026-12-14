@@ -15,8 +15,8 @@
     const FONT = "'Segoe UI', Tahoma, Geneva, Verdana, sans-serif";
 
     let net, history, running = false;
-    let emb = null, hid = null, circle = null, preds = null;
-    let lastPca = 0, lastGrid = 0, lastHid = 0, stepCount = 0, speedT = 0;
+    let emb = null, circle = null, preds = null;
+    let lastPca = 0, lastGrid = 0, stepCount = 0, speedT = 0;
     let pair = 0;             // which pair of PCs is shown (0 → PC1/PC2)
     let plotPts = [];         // screen positions of the dots, for hit-testing
 
@@ -35,10 +35,16 @@
             lr: num('lr'), wd: num('wd'), batchSize: Math.round(num('bs')) || 0, seed: Math.round(num('seed')) || 0,
         });
         history = [];
-        emb = hid = circle = preds = null;
+        emb = circle = preds = null;
         setText('.P', P); setText('.Pm1', P - 1);
         setText('.nPairs', fmtInt(P * P));
-        setText('.dval', net.d); setText('.hval', net.H);
+        setText('.dval', net.d);
+        const pc = net.paramCounts(), f = fmtInt;
+        $('params').innerHTML = `<b>Learned numbers (parameters):</b> embedding table ${P} × ${net.d} = ${f(pc.embed)} · `
+            + `hidden layer ${2 * net.d} × ${net.H} + ${net.H} = ${f(pc.hidden)} · output layer ${net.H} × ${P} + ${P} = ${f(pc.output)} · `
+            + `<b>total ${f(pc.total)}</b>. Training adjusts all of them.`;
+        $('dimEmb').textContent = `2 × ${net.d} = ${2 * net.d} numbers`;
+        $('dimOut').textContent = `${P} numbers`;
         const share = net.trainIdx.length / (P * P);
         setText('.nTrain', Math.abs(share - 0.5) < 0.01 ? 'half' : `${Math.round(share * 100)}% (${fmtInt(net.trainIdx.length)})`);
         record();
@@ -67,8 +73,8 @@
             done = true;
             msg = '<b>Solved</b>: it answers pairs it has never seen.';
             msg += circle && circle.consistency >= CLEAN
-                ? ' Look at section 3: the numbers now sit on a circle.'
-                : ' Keep training a little so the circles in section 3 become cleaner.';
+                ? ' Look at section 4: the numbers now sit on a circle.'
+                : ' Keep training a little so the circles in section 4 become cleaner.';
         }
         el.innerHTML = msg;
         el.classList.toggle('done', done);
@@ -109,15 +115,12 @@
         drawCurves();
         if (force || now - lastPca > 250) {
             computeEmb();
-            drawPca(); updateReadout(); updateAdder(); drawSpectrum();
+            drawPca(); updateReadout(); updateAdder(); drawSpectrum(); drawNet();
             lastPca = now;
         }
         if (force || now - lastGrid > 600) {
             if ($('gridCanvas').offsetParent) { preds = net.predictAll(); drawGrid(); }
             lastGrid = now;
-        }
-        if ((force || now - lastHid > 1200) && $('hidCanvas').offsetParent) {
-            computeHid(); drawHid(); lastHid = now;
         }
         if (!running) updateStatus();
     }
@@ -143,7 +146,7 @@
     // ---------- training curves ----------
     function lineChart(canvas, keys, { log = false, yMin, yMax, fmt }) {
         const { ctx, w, h } = ctx2d(canvas);
-        const m = { l: 42, r: 22, t: 8, b: 30 };
+        const m = { l: 50, r: 22, t: 8, b: 30 };
         const pw = w - m.l - m.r, ph = h - m.t - m.b;
         const xMax = Math.max(100, history[history.length - 1].step);
         const tf = log ? (v) => Math.log10(Math.max(v, 1e-6)) : (v) => v;
@@ -160,7 +163,7 @@
         ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
         for (let v = lo; v <= hi + 1e-9; v += ys) {
             ctx.beginPath(); ctx.moveTo(m.l, Y(v)); ctx.lineTo(w - m.r, Y(v)); ctx.stroke();
-            ctx.fillText(log ? (v >= 0 ? String(10 ** v) : '1e' + v) : fmt(v), m.l - 6, Y(v));
+            ctx.fillText(log ? (v >= -4 ? String(+(10 ** v).toFixed(4)) : '1e' + v) : fmt(v), m.l - 6, Y(v));
         }
         const xs = niceStep(xMax, w < 400 ? 3 : 5);
         ctx.textAlign = 'center'; ctx.textBaseline = 'top';
@@ -343,25 +346,71 @@
         $('addOut').innerHTML = html;
     }
 
-    // ---------- hidden layer view ----------
-    function computeHid() {
-        hid = pca(net.hiddenAll(), 2, hid && hid.components[0].length === net.H ? hid : null);
-        $('hidExplained').textContent = `PC1: ${(hid.explained[0] * 100).toFixed(1)}%, PC2: ${(hid.explained[1] * 100).toFixed(1)}% of the spread.`;
+    // ---------- network diagram ----------
+    function cellColor(v, m) {
+        const t = Math.max(-1, Math.min(1, v / (m || 1)));
+        const [r, g, b] = t >= 0 ? [47, 111, 223] : [224, 118, 47];
+        const a = Math.abs(t);
+        return `rgb(${Math.round(255 + (r - 255) * a)},${Math.round(255 + (g - 255) * a)},${Math.round(255 + (b - 255) * a)})`;
     }
-    function drawHid() {
-        if (!hid) return;
-        const { ctx, w, h } = ctx2d($('hidCanvas'));
-        const P = net.P, n = hid.rows, pr = hid.projections;
-        let mx = 1e-9;
-        for (let i = 0; i < 2 * n; i++) mx = Math.max(mx, Math.abs(pr[i]));
-        const s = (Math.min(w, h) / 2 - 14) / mx, cx = w / 2, cy = h / 2;
-        ctx.globalAlpha = 0.65;
-        for (let r = 0; r < n; r++) {
-            const a = (r / P) | 0, b = r % P;
-            ctx.fillStyle = hue((a + b) % P, P);
-            ctx.fillRect(cx + pr[2 * r] * s - 1.5, cy - pr[2 * r + 1] * s - 1.5, 3, 3);
+
+    // Draws values as a grid of coloured squares, at most `perRow` per row.
+    function cells(canvas, vals, maxAbs, perRow) {
+        const box = canvas.parentElement, cs = getComputedStyle(box);
+        const label = box.classList.contains('emb') ? canvas.previousElementSibling.offsetWidth + 6 : 0;
+        const avail = box.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - label;
+        const cols = Math.min(vals.length, perRow), rows = Math.ceil(vals.length / cols);
+        const cell = Math.max(4, Math.min(18, Math.floor(avail / cols)));
+        canvas.style.width = cols * cell + 'px';
+        canvas.style.height = rows * cell + 'px';
+        const { ctx } = ctx2d(canvas);
+        const gap = cell >= 7 ? 1 : 0;
+        vals.forEach((v, i) => {
+            ctx.fillStyle = cellColor(v, maxAbs);
+            ctx.fillRect((i % cols) * cell, Math.floor(i / cols) * cell, cell - gap, cell - gap);
+        });
+        ctx.strokeStyle = C.line; ctx.lineWidth = 1;
+        ctx.strokeRect(0.5, 0.5, cols * cell - 1, rows * cell - 1);
+    }
+
+    function drawNet() {
+        if (!net) return;
+        const P = net.P, a = mod(Math.round(num('na')) || 0, P), b = mod(Math.round(num('nb')) || 0, P);
+        const t = net.trace(a, b), ans = (a + b) % P;
+        $('labA').textContent = `a = ${a}`;
+        $('labB').textContent = `b = ${b}`;
+        let me = 1e-9;
+        for (const v of t.ea.concat(t.eb)) me = Math.max(me, Math.abs(v));
+        cells($('embA'), t.ea, me, 16);
+        cells($('embB'), t.eb, me, 16);
+        const mh = Math.max(1e-9, ...t.hidden);
+        cells($('hidStrip'), t.hidden, mh, 16);
+        const on = t.hidden.filter((v) => v > 0).length;
+        $('dimHid').textContent = `${net.H} numbers · ${on} switched on`;
+
+        // output probabilities as bars
+        const cv = $('outBars');
+        const { ctx, w, h } = ctx2d(cv);
+        const m = { l: 2, r: 2, t: 16, b: 16 }, bw = (w - m.l - m.r) / P, ph = h - m.t - m.b;
+        ctx.strokeStyle = C.line; ctx.beginPath(); ctx.moveTo(m.l, h - m.b + 0.5); ctx.lineTo(w - m.r, h - m.b + 0.5); ctx.stroke();
+        for (let i = 0; i < P; i++) {
+            const bh = Math.max(t.probs[i] > 0.005 ? 1 : 0, t.probs[i] * ph);
+            ctx.fillStyle = i === t.pred ? (i === ans ? C.ok : C.bad) : C.accent;
+            ctx.globalAlpha = i === t.pred ? 1 : 0.55;
+            ctx.fillRect(m.l + i * bw + 0.5, h - m.b - bh, Math.max(1, bw - 1), bh);
         }
         ctx.globalAlpha = 1;
+        ctx.font = `10px ${FONT}`; ctx.fillStyle = C.mute; ctx.textBaseline = 'top';
+        ctx.textAlign = 'left'; ctx.fillText('0', m.l, h - m.b + 3);
+        ctx.textAlign = 'right'; ctx.fillText(String(P - 1), w - m.r, h - m.b + 3);
+        const px = m.l + (t.pred + 0.5) * bw;
+        ctx.textAlign = 'center'; ctx.textBaseline = 'bottom'; ctx.fillStyle = C.ink; ctx.font = `bold 11px ${FONT}`;
+        ctx.fillText(`${t.pred}: ${Math.round(t.prob * 100)}%`, Math.min(w - 22, Math.max(22, px)), h - m.b - Math.max(1, t.prob * ph) - 2);
+
+        const right = t.pred === ans;
+        $('netAns').textContent = t.pred;
+        $('netAns').className = 'bigans ' + (right ? 'ok' : 'bad');
+        $('netConf').innerHTML = `${Math.round(t.prob * 100)}% sure<br>${right ? '✓ correct' : `✗ should be ${ans}`}`;
     }
 
     // ---------- frequency spectrum ----------
@@ -431,7 +480,7 @@
     $('pcaCanvas').addEventListener('pointerdown', (e) => {
         const p = nearestDot(e);
         if (!p) return;
-        $('qa').value = p.n;
+        $('qa').value = $('na').value = p.n;
         refresh(true);
     });
     $('gridCanvas').addEventListener('pointermove', gridTip);
@@ -454,7 +503,11 @@
     $('kstep').addEventListener('input', () => { $('autoStep').checked = false; drawPca(); });
     $('autoStep').addEventListener('change', () => refresh(true));
     for (const id of ['lines', 'labels']) $(id).addEventListener('change', drawPca);
-    for (const id of ['qa', 'qb']) $(id).addEventListener('input', () => { updateAdder(); drawPca(); });
+    const partner = { qa: 'na', na: 'qa', qb: 'nb', nb: 'qb' };
+    for (const id of Object.keys(partner)) $(id).addEventListener('input', () => {
+        $(partner[id]).value = $(id).value;
+        updateAdder(); drawPca(); drawNet();
+    });
     document.querySelectorAll('details').forEach((d) => d.addEventListener('toggle', () => refresh(true)));
     let resizeT;
     window.addEventListener('resize', () => { clearTimeout(resizeT); resizeT = setTimeout(() => refresh(true), 100); });

@@ -28,9 +28,55 @@
                 <p>There are <span class="P">59</span> × <span class="P">59</span> = <b class="nPairs">3,481</b> possible pairs. The network is shown only <b class="nTrain">half</b> of them, with the right answers. The other half is kept hidden and used as a <b>test</b>: the network never sees those pairs during training, so getting them right means it has worked out the rule rather than memorising answers.</p>
             </section>
 
-            <!-- 2. Training -->
+            <!-- 2. The network -->
             <section class="card">
-                <h2><span class="num">2</span> Train the network</h2>
+                <h2><span class="num">2</span> The network</h2>
+                <p>Follow one pair through the network, from left to right. Each small square is one number the network computes: <span class="key pos">blue</span> is positive, <span class="key neg">orange</span> is negative, and pale means close to zero. The squares change as the network trains.</p>
+                <div class="net">
+                    <div class="stage">
+                        <div class="stitle">Input</div>
+                        <div class="sdesc">two numbers</div>
+                        <div class="pairin">
+                            <label>a <input id="na" type="number" value="40" inputmode="numeric"></label>
+                            <label>b <input id="nb" type="number" value="25" inputmode="numeric"></label>
+                        </div>
+                    </div>
+                    <div class="arrow" aria-hidden="true"></div>
+                    <div class="stage">
+                        <div class="stitle">Embeddings</div>
+                        <div class="sdesc">Each number is looked up in a table with one row per number (<span class="P">59</span> rows). Each row holds
+                            <select id="d" aria-label="Embedding size"><option>2</option><option>4</option><option>8</option><option>16</option><option selected>32</option><option>64</option></select> values.</div>
+                        <div class="emb"><span class="elab" id="labA">a</span><canvas id="embA"></canvas></div>
+                        <div class="emb"><span class="elab" id="labB">b</span><canvas id="embB"></canvas></div>
+                        <div class="sdim" id="dimEmb"></div>
+                    </div>
+                    <div class="arrow" aria-hidden="true"></div>
+                    <div class="stage">
+                        <div class="stitle">Hidden layer</div>
+                        <div class="sdesc"><select id="H" aria-label="Hidden neurons"><option>16</option><option>32</option><option>64</option><option selected>128</option><option>256</option></select> neurons. Each one weighs all the embedding values, adds them up, and turns a negative result into 0.</div>
+                        <canvas id="hidStrip"></canvas>
+                        <div class="sdim" id="dimHid"></div>
+                    </div>
+                    <div class="arrow" aria-hidden="true"></div>
+                    <div class="stage">
+                        <div class="stitle">Output</div>
+                        <div class="sdesc">One score for each possible answer 0–<span class="Pm1">58</span>, turned into probabilities.</div>
+                        <canvas id="outBars"></canvas>
+                        <div class="sdim" id="dimOut"></div>
+                    </div>
+                    <div class="arrow" aria-hidden="true"></div>
+                    <div class="stage answer">
+                        <div class="stitle">Answer</div>
+                        <div class="bigans" id="netAns">?</div>
+                        <div class="sdesc" id="netConf"></div>
+                    </div>
+                </div>
+                <p class="params" id="params"></p>
+            </section>
+
+            <!-- 3. Training -->
+            <section class="card">
+                <h2><span class="num">3</span> Train the network</h2>
                 <div class="trainbar">
                     <button type="button" id="runBtn" class="primary">▶ Train</button>
                     <button type="button" id="resetBtn">↺ Reset</button>
@@ -74,10 +120,10 @@
                 </details>
             </section>
 
-            <!-- 3. Inside -->
+            <!-- 4. Inside -->
             <section class="card">
-                <h2><span class="num">3</span> Look inside: where did the numbers end up?</h2>
-                <p>The network stores each number as a list of <span class="dval">32</span> values (its <b>embedding</b>), which you can think of as a position in a <span class="dval">32</span>-dimensional space. We cannot draw that, so we use <b>PCA</b> to flatten it to two dimensions. Each coloured dot below is one number. Train the network and watch what happens to them.</p>
+                <h2><span class="num">4</span> Look inside: where did the numbers end up?</h2>
+                <p>Each number's embedding is a list of <span class="dval">32</span> values, so you can think of it as a point in a <span class="dval">32</span>-dimensional space. We cannot draw that, so we use <b>PCA</b> to flatten it to two dimensions. Each coloured dot below is one number. Train the network and watch what happens to them.</p>
 
                 <div class="viewer">
                     <div class="plotcol">
@@ -111,48 +157,43 @@
                 </div>
 
                 <details class="more">
-                    <summary>Other views: the hidden layer, and which "frequencies" the network uses</summary>
+                    <summary>Which "frequencies" does the network use?</summary>
                     <div class="extra">
-                        <h3>The hidden layer</h3>
-                        <p>Every pair (a, b) passes through a hidden layer of <span class="hval">128</span> neurons. This plot shows all <span class="nPairs">3,481</span> pairs, flattened with PCA the same way and coloured by the correct answer.</p>
-                        <div class="plotbox"><canvas id="hidCanvas" aria-label="PCA projection of the hidden layer"></canvas></div>
-                        <p class="explained" id="hidExplained"></p>
-
-                        <h3>Frequencies</h3>
-                        <p>Each circle has a "frequency" <i>f</i>: going round it, adding 1 moves you <i>f</i> seats. This chart shows how much of the embedding belongs to each frequency. After training, a few tall bars usually stand out: those are the circles the network built.</p>
+                        <p>Each circle has a frequency <i>f</i>: going round it, adding 1 moves you <i>f</i> seats (or <span class="P">59</span> − <i>f</i> going the other way). The bars show how much of the embeddings belongs to each frequency. After training, a few tall bars stand out: those are the circles the network built.</p>
                         <canvas id="specCanvas" aria-label="Fourier spectrum of the embeddings"></canvas>
                     </div>
                 </details>
             </section>
 
-            <!-- 4. Explanation -->
-            <section class="card prose">
-                <h2><span class="num">4</span> What is going on?</h2>
-
-                <h3>A circle is a natural way to add with wrap-around</h3>
-                <p>On a 12-hour clock, start at 10 and go forward 5 hours: you land on 3, not 15. Moving around a circle wraps you back to the start automatically. Adding mod <span class="P">59</span> is the same kind of wrap-around, with <span class="P">59</span> positions instead of 12. If every number sits at a point on a circle, then <b>adding a number means turning a fixed distance around the circle</b>. The network discovers this on its own, because it is the simplest way to get every pair right.</p>
-
-                <h3>Think of <span class="P">59</span> seats around a round table</h3>
-                <p>Each number sits in one seat. The network chooses who sits where. It does <b>not</b> have to seat them in the order 0, 1, 2, …. Going clockwise you might find 0, 7, 14, 21, …: each neighbour is the previous number + 7, wrapping around past <span class="Pm1">58</span> (so 56 + 7 = 63 becomes 4). That number, 7 in this example, is the <b>step</b>: what you add to move one seat round. The <i>auto</i> option above finds it for you, so that the lines join each number to its neighbour.</p>
-
-                <h3>Adding 1 always moves you the same distance</h3>
-                <p>In that example, count the seats from 0 to 1 and you get 17. The same is true for any number: 8 sits 17 seats after 7, and 15 sits 17 seats after 14. So:</p>
-                <ul>
-                    <li>adding 1 moves you 17 seats,</li>
-                    <li>adding k moves you 17 × k seats (minus 59 for each full lap),</li>
-                    <li>adding 7 moves you 7 × 17 = 119 = 59 + 59 + <b>1</b> seat, which is why 7 is the step.</li>
-                </ul>
-                <p>To work out 40 + 25, start at 40's seat and move as far as "+25" goes. You land on 6's seat. Because every addition is just "move a fixed distance round the table", the wrap-around at 59 takes care of itself, and the network can answer pairs it has never seen. Use <i>Add on the circle</i> above to try this with your own network's numbers.</p>
-
-                <h3>Why not simply 0, 1, 2, …?</h3>
-                <p>That seating would work just as well. The network has no reason to prefer it: any order in which "adding 1" is always the same distance works. Which one it ends up with depends on its random starting point. Change the <i>seed</i> in the settings below and train again to get a different order.</p>
-
-                <h3>Why several circles?</h3>
-                <p>The network builds several circles at once, each with its own seating. Switch between <i>PC1 &amp; PC2</i>, <i>PC3 &amp; PC4</i> and so on to see them. One circle gives only a rough answer. Combining several is like asking several people with different clocks: each is a little unsure, but they all agree only on the right answer.</p>
-
-                <h3>Memorising first, understanding later</h3>
-                <p>Look at the accuracy chart. Training accuracy reaches 100% quickly, while accuracy on unseen pairs stays near zero for a while: the network first <b>memorises</b> the training pairs like a lookup table. A setting called <i>weight decay</i> keeps gently shrinking the network's weights. Memorising ~1,700 separate facts needs large weights, while the circle trick works with small ones, so the circles slowly take over. At that point accuracy on unseen pairs suddenly jumps to 100%. This delayed jump is called <b>grokking</b>.</p>
-
+            <!-- 5. Explanation -->
+            <section class="card">
+                <h2><span class="num">5</span> What is going on?</h2>
+                <div class="ideas">
+                    <div class="idea">
+                        <h3>Adding = turning</h3>
+                        <p>On a clock, 10 + 5 lands on 3: going round a circle wraps around by itself. If every number is a point on a circle, adding a number means turning a fixed distance.</p>
+                    </div>
+                    <div class="idea">
+                        <h3>Any seating works</h3>
+                        <p>The numbers do not have to sit in the order 0, 1, 2, … around the circle; the network picks its own order. The <b>step</b> is what you add to move one seat, for example 0, 7, 14, 21, ….</p>
+                    </div>
+                    <div class="idea">
+                        <h3>+1 is always the same distance</h3>
+                        <p>If adding 1 moves you 17 seats, adding <i>k</i> moves you 17 × <i>k</i> seats (minus full laps), from any number. So the network can answer pairs it has never seen.</p>
+                    </div>
+                    <div class="idea">
+                        <h3>Several circles</h3>
+                        <p>The network builds several circles with different seatings (PC1 &amp; PC2, PC3 &amp; PC4, …). Each gives a rough answer; together they agree only on the right one.</p>
+                    </div>
+                    <div class="idea">
+                        <h3>Memorise first, understand later</h3>
+                        <p>It first memorises the training pairs. <i>Weight decay</i> keeps shrinking the weights, and the circles need far smaller weights than memorising, so they slowly take over. That sudden jump is called <b>grokking</b>.</p>
+                    </div>
+                    <div class="idea try">
+                        <h3>Try this</h3>
+                        <p>Change the seed: you get a different seating. Set weight decay to 0: it memorises but may never generalise. Use only 2 embedding values: can it still fit a circle?</p>
+                    </div>
+                </div>
                 <p class="ref">Further reading: Nanda et al., <i>Progress measures for grokking via mechanistic interpretability</i> (2023); Gromov, <i>Grokking modular arithmetic</i> (2023).</p>
             </section>
 
@@ -163,15 +204,13 @@
                     <div class="setgrid">
                         <label><span>Modulus</span><input id="P" type="number" min="5" max="113" value="59" inputmode="numeric"></label>
                         <label><span>Share of pairs used for training</span><input id="frac" type="number" min="0.1" max="0.9" step="0.05" value="0.5"></label>
-                        <label><span>Embedding size</span><input id="d" type="number" min="2" max="128" value="32" inputmode="numeric"></label>
-                        <label><span>Hidden neurons</span><input id="H" type="number" min="8" max="512" value="128" inputmode="numeric"></label>
                         <label><span>Seed (random start)</span><input id="seed" type="number" value="1" inputmode="numeric"></label>
                         <label><span>Learning rate</span><input id="lr" type="number" step="0.001" value="0.005"></label>
                         <label><span>Weight decay</span><input id="wd" type="number" step="0.1" value="1"></label>
                         <label><span>Batch size (0 = all)</span><input id="bs" type="number" min="0" step="64" value="512" inputmode="numeric"></label>
                     </div>
-                    <p class="hint">The first five settings start a new network. Learning rate, weight decay and batch size can be changed while training. Try weight decay 0: the network still memorises the training pairs, but it may never generalise. A smaller training share makes generalising slower or impossible.</p>
-                    <p class="hint">The model: each number has a learned embedding; the two embeddings feed a hidden layer of ReLU neurons, then a softmax over the possible answers. It is trained with AdamW, written in plain JavaScript (<span id="speed">–</span>).</p>
+                    <p class="hint">The first three settings start a new network (embedding size and hidden neurons are set in section 2). Learning rate, weight decay and batch size can be changed while training. Try weight decay 0: the network still memorises the training pairs, but it may never generalise. A smaller training share makes generalising slower or impossible.</p>
+                    <p class="hint">Training uses the AdamW optimiser, written in plain JavaScript (<span id="speed">–</span>).</p>
                 </details>
             </section>
         </main>

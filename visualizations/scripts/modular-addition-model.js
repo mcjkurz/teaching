@@ -270,6 +270,22 @@
       return { pred: am, prob: probs[am], probs };
     }
 
+    // Everything the network computes for one pair, for drawing the diagram.
+    trace(a, b) {
+      const { P, d, H } = this;
+      a = ((a % P) + P) % P; b = ((b % P) + P) % P;
+      const E = this.params.E;
+      const ea = Array.from(E.subarray(a * d, (a + 1) * d));
+      const eb = Array.from(E.subarray(b * d, (b + 1) * d));
+      const r = this.predict(a, b); // runs the forward pass, filling this.hb
+      return { ea, eb, hidden: Array.from(this.hb), probs: Array.from(r.probs), pred: r.pred, prob: r.prob };
+    }
+
+    paramCounts() {
+      const { P, d, H } = this;
+      return { embed: P * d, hidden: 2 * d * H + H, output: H * P + P, total: P * d + 2 * d * H + H + H * P + P };
+    }
+
     // Argmax prediction for every pair (a,b), indexed a*P + b.
     predictAll() {
       const { P, logits } = this;
