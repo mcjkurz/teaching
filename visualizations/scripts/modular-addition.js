@@ -302,7 +302,11 @@
             return;
         }
         if (circle.consistency < CLEAN) {
-            el.innerHTML = `<p class="big">No clean circle in this view yet.</p>
+            const solved = history[history.length - 1].teA >= 0.98;
+            el.innerHTML = solved
+                ? `<p class="big">This view is blurry.</p>
+                <p>The network has built several circles of about the same size. When two circles are equally big, PCA cannot tell them apart, so this view shows a blend of both. Try the other buttons above the plot: another view usually shows a clean circle.</p>`
+                : `<p class="big">No clean circle in this view yet.</p>
                 <p>Keep training, or try another pair of components with the buttons above the plot. Circles usually appear once accuracy on unseen pairs starts to rise.</p>`;
             return;
         }
@@ -313,7 +317,7 @@
             <p class="big">The numbers sit on a <b>circle</b>.</p>
             <p>Going clockwise from 0: <b>${seq}, …</b><br>Each number is the one before it <b class="hl">+ ${st}</b>${st > 1 ? ` (wrapping around past ${P - 1})` : ''}. So <b>${st}</b> is the step: adding ${st} moves you one seat.</p>
             <p>Adding <b>1</b> moves you <b class="hl">${p1}</b> seat${p1 === 1 ? '' : 's'} clockwise, from any number. Adding <i>k</i> moves you ${p1} × <i>k</i> seats, minus ${P} for each full lap.</p>`
-            + (circle.consistency < SHARP ? '<p class="hint">This view still mixes in a bit of another circle, so a few dots are out of place. It gets cleaner with more training.</p>' : '');
+            + (circle.consistency < SHARP ? '<p class="hint">A few dots are out of place because this view mixes in a bit of another circle of similar size. If it stays blurry, try the other buttons.</p>' : '');
     }
 
     // ---------- add on the circle ----------
