@@ -69,12 +69,11 @@
         else if (h.trA < 0.98) msg = 'Learning the training pairs…';
         else if (h.teA < 0.3) msg = '<b>Memorised</b> the training pairs, but it still cannot answer pairs it has not seen. Keep training: something changes inside.';
         else if (h.teA < 0.98) msg = '<b>Starting to understand</b>: accuracy on unseen pairs is climbing.';
-        else {
+        else if (h.teL > 1e-5) {
+            msg = '<b>Getting unseen pairs right</b>, but it is not yet confident: the loss is still falling. Keep training, and watch the circles in section 4 become cleaner.';
+        } else {
             done = true;
-            msg = '<b>Solved</b>: it answers pairs it has never seen.';
-            msg += circle && circle.consistency >= CLEAN
-                ? ' Look at section 4: the numbers now sit on a circle.'
-                : ' Keep training a little so the circles in section 4 become cleaner.';
+            msg = '<b>Solved</b>: it answers pairs it has never seen, and confidently. Look at section 4 to see the circles.';
         }
         el.innerHTML = msg;
         el.classList.toggle('done', done);
