@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neural Network Playground</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/nn-playground.css">
+</head>
+<body>
+    <div class="container wide">
+        <header>
+            <h1>Neural Network Playground</h1>
+            <p>Build a small neural network and train it in your browser, on handwritten digits or on simple problems with points on a plane</p>
+        </header>
+
+        <main>
+            <label class="nn-lock"><input type="checkbox" id="nn-lock"> lock text selection</label>
+            <div class="nn-fit"><div class="nn-stage">
+  <div class="play">
+
+    <!-- left: problem and input -->
+    <div class="pcol left">
+      <label class="ctl ds"><span class="k">Problem</span>
+        <select id="ds">
+          <option value="digits">Digits (MNIST)</option>
+          <option value="clusters">Two clusters</option>
+          <option value="circle">Circle</option>
+          <option value="xor">XOR</option>
+          <option value="spiral">Spiral</option>
+        </select></label>
+      <div class="lbl"><span class="img-only">① Input: draw a digit</span><span class="d2-only">① Input: the data</span></div>
+      <canvas id="pad" class="img-only" width="448" height="448" title="Draw a digit here"></canvas>
+      <canvas id="data" class="d2-only" width="472" height="472" title="Click or drag to pick a point"></canvas>
+      <div class="btnrow">
+        <button type="button" id="b-clear" class="img-only" title="C">Clear</button>
+        <button type="button" id="b-test" class="img-only" title="N">Test digit</button>
+        <button type="button" id="b-newdata" class="d2-only" title="New random data and a fresh network">New data</button>
+        <button type="button" id="b-point" class="d2-only" title="N">Test point</button>
+      </div>
+      <div class="truth" id="truth"></div>
+      <div class="stats">
+        <div><b id="st-seen">0</b><span>examples seen</span></div>
+        <div><b id="st-epoch">0.00</b><span>epochs</span></div>
+        <div><b id="st-loss">–</b><span>loss</span></div>
+        <div><b id="st-acc">–</b><span>test accuracy</span></div>
+      </div>
+    </div>
+
+    <!-- centre: the network -->
+    <div class="pcol mid">
+      <div class="topbar">
+        <div class="ctl"><span class="k">Hidden layers</span>
+          <button type="button" id="b-lminus" aria-label="Remove a layer">−</button><b id="nlayers">2</b><button type="button" id="b-lplus" aria-label="Add a layer">+</button></div>
+        <div class="acthint">Click a layer's label to change its activation</div>
+      </div>
+      <div class="netwrap" id="netwrap">
+        <svg id="net" viewBox="0 0 612 420" width="612" height="420"></svg>
+        <div id="actpills"></div>
+        <div id="steppers"></div>
+        <div id="wtip">
+          <div class="wpart"><canvas class="wmap" width="140" height="140"></canvas><div class="cap"></div></div>
+          <div class="tpart"><canvas class="tops" width="300" height="300"></canvas><div class="cap">The nine test images that activate it most<br>(corner = true answer)</div></div>
+          <div class="mpart"><canvas class="map" width="300" height="300"></canvas><div class="cap"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- right: output and training -->
+    <div class="pcol right">
+      <div class="pred img-only">
+        <div class="lbl">② The network's guess</div>
+        <div class="predrow"><div class="digit" id="pdigit">?</div><div class="conf"><b id="pconf">0%</b><span>confidence</span></div></div>
+      </div>
+      <div class="lbl d2-only">② The network's decision</div>
+      <canvas id="bound" class="d2-only" width="440" height="440" title="Click or drag to pick a point"></canvas>
+      <div class="btnrow">
+        <button type="button" id="b-train" class="primary" title="T">▶ Train</button>
+        <button type="button" id="b-speed" title="Slow motion">Slow</button>
+        <button type="button" id="b-reset" class="big" title="Reset (R)">↺</button>
+      </div>
+      <label class="ctl lr"><span class="k">Learning rate</span>
+        <select id="lr"><option>0.0001</option><option>0.01</option><option>0.03</option><option selected>0.1</option><option>0.3</option><option>1</option></select></label>
+      <canvas id="chart" width="440" height="500"></canvas>
+    </div>
+  </div>
+            </div></div>
+
+            <section class="guide">
+                <h2>How to use it</h2>
+                <ul>
+                    <li>Choose a problem from the <b>Problem</b> menu. The handwritten digits come from MNIST: the network trains on 8,000 images of 14×14 pixels and is tested on 1,000 images it never sees during training. The four other problems are sets of points on a plane, and the network has to decide whether each point is pink or teal.</li>
+                    <li>Press <b>Train</b> to start learning and press it again to pause. The <b>Slow</b> button runs one small batch of examples at a time, so you can follow every change in the weights.</li>
+                    <li>With digits, draw a digit on the pad or press <b>Test digit</b> to load a random test image. Your drawing is cropped, rescaled and centred in the same way as the MNIST digits.</li>
+                    <li>With the point problems, the left plot shows the training data and the right plot shows how the network currently divides the plane. Click or drag on either plot to send that point through the network and watch the neurons respond.</li>
+                    <li>Use <b>−</b> and <b>+</b> to change the number of hidden layers (0 to 4) and the number of neurons in each layer. Click a layer's label to switch its activation between ReLU, Sigmoid and none (linear).</li>
+                    <li>Hover over a neuron to see what it responds to. With digits, you see the nine test images that activate it most, and a first-layer neuron also shows its weights as a 14×14 picture. With the point problems, you see the neuron's output at every point of the plane. Click a neuron to keep only its own connections visible.</li>
+                    <li>Keyboard shortcuts: <kbd>T</kbd> trains or pauses, <kbd>R</kbd> resets the network, <kbd>C</kbd> clears the pad, and <kbd>N</kbd> loads a new test example.</li>
+                </ul>
+                <h2>Things to try</h2>
+                <ul>
+                    <li>Remove every hidden layer and train on the digits. The model then becomes a logistic regression on raw pixels, and it still reaches about 90% accuracy.</li>
+                    <li>Remove every hidden layer and try Two clusters, then Circle and XOR. A network without hidden layers can only draw a straight boundary, so it solves the first problem and stays near 50% on the other two.</li>
+                    <li>Set every layer to none (linear) and train on Circle. Stacked linear layers collapse into a single linear layer, so the boundary stays straight however many layers you add.</li>
+                    <li>Hover over the neurons of the first hidden layer in a trained Circle or XOR network. Each one draws a single straight cut through the plane, and the later layers combine these cuts into curved regions.</li>
+                    <li>The Spiral is the hardest problem here. The default network needs a few hundred thousand examples, and you can watch the boundary slowly wind its way between the two arms.</li>
+                    <li>Compare a learning rate of 0.0001 with a rate of 1. The first barely moves, and the second can make training diverge.</li>
+                </ul>
+            </section>
+        </main>
+    </div>
+    <script src="data/mnist-14x14.js"></script>
+    <script src="scripts/nn-playground.js"></script>
+</body>
+</html>

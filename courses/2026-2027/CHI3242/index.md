@@ -404,7 +404,7 @@ title: CHI3242
           <li><span class="lang-en">(optional)</span><span class="lang-zh" lang="zh-Hant">（選讀）</span> <a href="https://www.youtube.com/watch?v=qx7hirqgfuU">Welch Labs</a>, “Why Deep Learning Works Unreasonably Well” <span class="lang-en">(video)</span><span class="lang-zh" lang="zh-Hant">（影片）</span></li>
         </ul>
       </td>
-      <td class="notes"><a href="slides/bert/">Slides</a><br><a href="https://mcjkurz.github.io/teaching/visualizations/xor-problem.html">XOR problem</a><br><a href="https://mcjkurz.github.io/teaching/visualizations/neural-network-mnist.html">Digit network</a><br><a href="https://mcjkurz.github.io/teaching/visualizations/attention-keys-queries.html">Attention</a><br><a href="https://colab.research.google.com/drive/18X8K_XXXghnzjoaeMExL3I9EVwF_8BRA?usp=sharing">Colab demo</a></td>
+      <td class="notes"><a href="slides/bert/">Slides</a><br><a href="https://mcjkurz.github.io/teaching/visualizations/xor-problem.html">XOR problem</a><br><a href="https://mcjkurz.github.io/teaching/visualizations/nn-playground.html">Digit network</a><br><a href="https://mcjkurz.github.io/teaching/visualizations/attention-keys-queries.html">Attention</a><br><a href="https://colab.research.google.com/drive/18X8K_XXXghnzjoaeMExL3I9EVwF_8BRA?usp=sharing">Colab demo</a></td>
     </tr>
   </tbody>
   <tbody class="block-b">

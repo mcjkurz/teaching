@@ -1,4 +1,4 @@
-/* Styles for neural-network-mnist.html, copied from the CHI3242 "bert" slide deck. */
+/* Styles for nn-playground.html (Neural Network Playground). */
 :root {
   --bg: #ffffff;
   --ink: #1b2333;
@@ -17,49 +17,44 @@
   --cjk: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", sans-serif;
 }
 
-/* bilingual text: Chinese large, English smaller */
-.zh { font-family: var(--cjk), var(--latin); font-size: 1.22em; font-weight: 500; }
-.en { font-family: var(--latin), var(--cjk); font-size: .8em; color: var(--mute); }
-.bi > .zh, .bi > .en { display: block; }
-.bi > .zh { font-size: 32px; line-height: 1.3; }
-.bi > .en { font-size: 21px; line-height: 1.3; margin-top: 2px; }
-.bi.sm > .zh { font-size: 24px; } .bi.sm > .en { font-size: 17px; }
-.bi.xs > .zh { font-size: 19px; } .bi.xs > .en { font-size: 14px; }
+/* digits show the drawing pad and the guessed digit; the 2D problems show the two plots */
+.nn-stage.d2 .img-only, .nn-stage:not(.d2) .d2-only { display: none !important; }
 
 /* ───────── playground ───────── */
 .play { display: grid; grid-template-columns: 236px 612px 1fr; gap: 20px; height: 520px; }
 .pcol { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
-.lbl .zh { font-weight: 600; }
+.lbl { font-size: 17px; font-weight: 600; line-height: 24px; white-space: nowrap; }
 
 button { font: inherit; cursor: pointer; }
 .btnrow { display: flex; gap: 6px; }
-.btnrow button { flex: 1; height: 40px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); font-family: var(--cjk), var(--latin); font-size: 17px; padding: 0 6px; white-space: nowrap; }
-.btnrow button span { font-family: var(--latin); font-size: 12px; color: var(--mute); }
+.btnrow button { flex: 1; height: 40px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); font-family: var(--latin); font-size: 16px; padding: 0 6px; white-space: nowrap; }
 .btnrow button:hover { background: #eef2f8; }
 .btnrow button.primary { background: var(--tgt); border-color: var(--tgt); color: #fff; flex: 1.6; }
-.btnrow button.primary span { color: #d6e2fb; }
 .btnrow button.primary.running { background: var(--col); border-color: var(--col); }
 .btnrow button.on { background: var(--tgt-bg); border-color: var(--tgt); }
-.btnrow button.stack { line-height: 1.05; font-size: 16px; }
-.btnrow button.stack span { display: block; font-size: 11px; }
 .btnrow button.big { font-size: 25px; line-height: 1; }
 
 #pad { width: 236px; height: 236px; border: 2px solid var(--line); border-radius: 14px; background: #fff; touch-action: none; cursor: crosshair;
   background-image: radial-gradient(circle, #e3e6ec 1.2px, transparent 1.3px); background-size: 16.86px 16.86px; background-position: 8.4px 8.4px; }
 .truth { font-size: 17px; height: 24px; color: var(--mute); }
 .truth b { font-size: 22px; color: var(--ink); }
+.truth .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; vertical-align: -1px; }
+#data, #bound { display: block; border: 2px solid var(--line); border-radius: 14px; touch-action: none; cursor: crosshair; }
+#data { width: 236px; height: 236px; }
+#bound { width: 220px; height: 220px; }
 .truth .ok { color: var(--ok); font-weight: 600; } .truth .no { color: var(--bad); font-weight: 600; }
 
 .topbar { display: flex; align-items: center; gap: 18px; height: 34px; }
-.ctl { display: flex; align-items: center; gap: 4px; font-size: 16px; font-family: var(--cjk), var(--latin); }
+.ctl { display: flex; align-items: center; gap: 4px; font-size: 16px; }
 .ctl .k { margin-right: 4px; white-space: nowrap; }
-.ctl .k i { font-style: normal; font-family: var(--latin); font-size: 12px; color: var(--mute); }
 .ctl button { white-space: nowrap; height: 30px; min-width: 30px; border: 1.5px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); font-size: 16px; padding: 0 8px; }
 .ctl button:hover { background: #eef2f8; }
 .ctl b { min-width: 26px; text-align: center; font-size: 19px; }
 .seg button.on { background: var(--tgt); border-color: var(--tgt); color: #fff; }
 .lr { justify-content: space-between; }
-.lr select { font: inherit; font-size: 17px; height: 32px; padding: 0 8px; border: 1.5px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); cursor: pointer; }
+.ds { gap: 8px; }
+.ds select { flex: 1; min-width: 0; }
+.lr select, .ds select { font: inherit; font-size: 17px; height: 32px; padding: 0 8px; border: 1.5px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); cursor: pointer; }
 
 .netwrap { position: relative; width: 612px; height: 470px; }
 #net { display: block; overflow: visible; }
@@ -101,12 +96,11 @@ button { font: inherit; cursor: pointer; }
 .conf span { font-size: 14px; color: var(--mute); }
 .stats { margin-top: auto; background: var(--panel); border-radius: 12px; padding: 10px 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; }
 .stats div b { display: block; font-size: 22px; line-height: 1.2; }
-.stats div span { display: block; line-height: 1.3; font-size: 13.5px; color: var(--mute); font-family: var(--cjk), var(--latin); }
+.stats div span { display: block; line-height: 1.3; font-size: 13.5px; color: var(--mute); }
 .stats b.bad { color: var(--bad); }
-.stats div span i { display: block; font-style: normal; font-family: var(--latin); font-size: 12px; }
 #chart { width: 100%; height: 250px; display: block; margin-top: auto; }
-.acthint { font-size: 14px; line-height: 1.25; color: var(--mute); font-family: var(--cjk), var(--latin); }
-.acthint i { display: block; font-style: normal; font-family: var(--latin); font-size: 12px; }
+.d2 #chart { height: 150px; }
+.acthint { font-size: 14px; line-height: 1.25; color: var(--mute); }
 
 /* ---------- page ---------- */
 .container.wide { max-width: 1160px; }
