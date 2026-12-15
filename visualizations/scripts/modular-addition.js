@@ -17,7 +17,8 @@
     let net, history, running = false;
     let emb = null, circle = null, preds = null;
     let lastPca = 0, lastGrid = 0, stepCount = 0, speedT = 0;
-    let pair = 0;             // which pair of PCs is shown (0 → PC1/PC2)
+    let pair = 0;             // which preset pair of PCs is shown (0 → PC1/PC2); -1 = custom
+    let axes = [0, 1];        // components on the x and y axes (0-based)
     let plotPts = [];         // screen positions of the dots, for hit-testing
 
     const num = (id) => parseFloat($(id).value);
@@ -198,11 +199,11 @@
     // ---------- PCA of the number embeddings ----------
     function computeEmb() {
         emb = pca(net.embeddings(), NPC, emb && emb.components[0].length === net.d ? emb : null);
-        const ix = 2 * pair, iy = 2 * pair + 1;
+        const [ix, iy] = axes;
         circle = iy < emb.k ? analyzeCircle(emb.projections, emb.k, ix, iy, net.P) : null;
         if ($('autoStep').checked) $('kstep').value = circle && circle.consistency >= CLEAN ? circle.step : 1;
         const ex = emb.explained;
-        $('explained').textContent = iy < emb.k
+        $('explained').textContent = ix < emb.k && iy < emb.k
             ? `These two directions hold ${((ex[ix] + ex[iy]) * 100).toFixed(0)}% of the spread of the embeddings (PC${ix + 1}: ${(ex[ix] * 100).toFixed(1)}%, PC${iy + 1}: ${(ex[iy] * 100).toFixed(1)}%).`
             : '';
     }
@@ -215,9 +216,28 @@
             b.type = 'button';
             b.textContent = `PC${2 * p + 1} & PC${2 * p + 2}`;
             b.className = p === pair ? 'on' : '';
-            b.onclick = () => { pair = p; buildPairButtons(); refresh(true); };
+            b.onclick = () => { pair = p; axes = [2 * p, 2 * p + 1]; buildPairButtons(); refresh(true); };
             seg.appendChild(b);
         }
+        const c = document.createElement('button');
+        c.type = 'button';
+        c.textContent = 'Custom';
+        c.className = pair < 0 ? 'on' : '';
+        c.onclick = () => { pair = -1; buildPairButtons(); refresh(true); };
+        seg.appendChild(c);
+        // custom: any component on each axis
+        const row = $('customAxes');
+        row.hidden = pair >= 0;
+        ['axX', 'axY'].forEach((id, a) => {
+            const sel = $(id);
+            sel.innerHTML = '';
+            for (let i = 0; i < NPC; i++) {
+                const o = new Option(`PC${i + 1}`, i, false, i === axes[a]);
+                o.disabled = i === axes[1 - a];   // the two axes must differ
+                sel.add(o);
+            }
+            sel.onchange = () => { axes[a] = +sel.value; buildPairButtons(); refresh(true); };
+        });
     }
 
     // Draws the projection; returns the screen geometry used.
@@ -226,7 +246,7 @@
         const cv = $('pcaCanvas');
         const { ctx, w, h } = ctx2d(cv);
         const P = net.P, k = emb.k, proj = emb.projections;
-        const ix = Math.min(2 * pair, k - 2), iy = ix + 1;
+        const ix = Math.min(axes[0], k - 1), iy = Math.min(axes[1], k - 1);
         let mx = 1e-9;
         for (let n = 0; n < P; n++) mx = Math.max(mx, Math.abs(proj[n * k + ix]), Math.abs(proj[n * k + iy]));
         const pad = w < 400 ? 22 : 30, s = (Math.min(w, h) / 2 - pad) / mx, cx = w / 2, cy = h / 2;

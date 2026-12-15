@@ -104,6 +104,9 @@ details.more[open] summary { margin-bottom: 0.8rem; }
 .seg button { flex: 1; border: 0; border-radius: 0; border-right: 1px solid var(--line); min-height: 38px; padding: 0.3rem 0.4rem; font-size: 0.85rem; }
 .seg button:last-child { border-right: 0; }
 .seg button.on { background: var(--accent); color: #fff; }
+.customaxes { display: flex; gap: 1.2rem; align-items: center; margin: -0.1rem 0 0.5rem; font-size: 0.88rem; color: var(--mute); }
+.customaxes[hidden] { display: none; }
+.customaxes select { font: inherit; color: var(--ink); padding: 0.2rem 0.4rem; border: 1px solid #ccc; border-radius: 6px; background: #fff; margin-left: 0.3rem; }
 .plotbox { position: relative; background: #fcfcfd; border: 1px solid var(--line); border-radius: 10px; }
 .plotbox canvas { aspect-ratio: 1; touch-action: manipulation; cursor: pointer; }
 .plotopts { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; align-items: center; margin-top: 0.5rem; font-size: 0.88rem; }
@@ -133,7 +136,7 @@ details.more[open] summary { margin-bottom: 0.8rem; }
 .ref { color: var(--mute); font-size: 0.82rem; margin-top: 1rem; }
 
 /* settings */
-.setgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0.5rem 1.2rem; margin-bottom: 0.8rem; }
+.setgrid { display: grid; grid-template-columns: 1fr; max-width: 340px; gap: 0.45rem; margin-bottom: 0.8rem; }
 .setgrid label { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; font-size: 0.88rem; }
 
 /* tooltip */
