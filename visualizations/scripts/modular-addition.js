@@ -21,6 +21,17 @@
     let plotPts = [];         // screen positions of the dots, for hit-testing
 
     const num = (id) => parseFloat($(id).value);
+    // Learning rate must be positive and weight decay non-negative; fix the field if it is not.
+    function lrVal() {
+        let v = num('lr');
+        if (!(v > 0)) { v = 0.0001; $('lr').value = v; }
+        return v;
+    }
+    function wdVal() {
+        let v = num('wd');
+        if (!(v >= 0)) { v = 0; $('wd').value = v; }
+        return v;
+    }
     const mod = (x, P) => ((x % P) + P) % P;
     const fmtInt = (n) => n.toLocaleString('en-US');
     const hue = (n, P) => `hsl(${(360 * n) / P}, 72%, 46%)`;
@@ -32,7 +43,7 @@
         net = new ModNet({
             P, d: Math.round(num('d')) || 32, H: Math.round(num('H')) || 128,
             trainFrac: Math.min(0.95, Math.max(0.05, num('frac') || 0.5)),
-            lr: num('lr'), wd: num('wd'), batchSize: Math.round(num('bs')) || 0, seed: Math.round(num('seed')) || 0,
+            lr: lrVal(), wd: wdVal(), batchSize: Math.round(num('bs')) || 0, seed: Math.round(num('seed')) || 0,
         });
         history = [];
         emb = circle = preds = null;
@@ -40,9 +51,11 @@
         setText('.nPairs', fmtInt(P * P));
         setText('.dval', net.d);
         const pc = net.paramCounts(), f = fmtInt;
-        $('params').innerHTML = `<b>Learned numbers (parameters):</b> embedding table ${P} × ${net.d} = ${f(pc.embed)} · `
-            + `hidden layer ${2 * net.d} × ${net.H} + ${net.H} = ${f(pc.hidden)} · output layer ${net.H} × ${P} + ${P} = ${f(pc.output)} · `
-            + `<b>total ${f(pc.total)}</b>. Training adjusts all of them.`;
+        $('params').innerHTML = `<b>Learned numbers (parameters):</b><br>`
+            + `embedding table ${P} × ${net.d} = ${f(pc.embed)}<br>`
+            + `hidden layer ${2 * net.d} × ${net.H} + ${net.H} = ${f(pc.hidden)}<br>`
+            + `output layer ${net.H} × ${P} + ${P} = ${f(pc.output)}<br>`
+            + `<b>total ${f(pc.total)}</b><br>Training adjusts all of them.`;
         $('dimEmb').textContent = `2 × ${net.d} = ${2 * net.d} numbers`;
         $('dimOut').textContent = `${P} numbers`;
         const share = net.trainIdx.length / (P * P);
@@ -80,7 +93,7 @@
     }
 
     function trainFor(ms) {
-        net.lr = num('lr'); net.wd = num('wd'); net.batchSize = Math.round(num('bs')) || 0;
+        net.lr = lrVal(); net.wd = wdVal(); net.batchSize = Math.round(num('bs')) || 0;
         const t0 = performance.now();
         do {
             net.step();
@@ -521,7 +534,7 @@
     // Optional: open the page as modular-addition.html?steps=3000 to start from a trained network.
     const pre = parseInt(new URLSearchParams(location.search).get('steps'), 10);
     if (pre > 0) {
-        net.lr = num('lr'); net.wd = num('wd'); net.batchSize = Math.round(num('bs')) || 0;
+        net.lr = lrVal(); net.wd = wdVal(); net.batchSize = Math.round(num('bs')) || 0;
         for (let i = 0; i < Math.min(pre, 20000); i++) { net.step(); if (net.t % EVAL_EVERY === 0) record(); }
         record();
         refresh(true);

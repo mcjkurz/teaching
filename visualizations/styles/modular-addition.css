@@ -185,7 +185,7 @@ details.more[open] summary { margin-bottom: 0.8rem; }
 .bigans { font-size: 2.6rem; font-weight: 600; line-height: 1.1; margin: 0.3rem 0; }
 .bigans.ok { color: var(--ok); }
 .bigans.bad { color: var(--bad); }
-.params { font-size: 0.8rem; color: var(--mute); margin: 0; }
+.params { font-size: 0.92rem; line-height: 1.5; color: var(--mute); margin: 0; }
 
 /* explanation cards */
 .ideas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem; }
