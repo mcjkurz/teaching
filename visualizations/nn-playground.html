@@ -89,22 +89,17 @@
             <section class="guide">
                 <h2>How to use it</h2>
                 <ul>
-                    <li>Choose a problem from the <b>Problem</b> menu. The handwritten digits come from MNIST: the network trains on 8,000 images of 14×14 pixels and is tested on 1,000 images it never sees during training. The four other problems are sets of points on a plane, and the network has to decide whether each point is pink or teal.</li>
-                    <li>Press <b>Train</b> to start learning and press it again to pause. The <b>Slow</b> button runs one small batch of examples at a time, so you can follow every change in the weights.</li>
-                    <li>With digits, draw a digit on the pad or press <b>Test digit</b> to load a random test image. Your drawing is cropped, rescaled and centred in the same way as the MNIST digits.</li>
-                    <li>With the point problems, the left plot shows the training data and the right plot shows how the network currently divides the plane. Click or drag on either plot to send that point through the network and watch the neurons respond.</li>
-                    <li>Use <b>−</b> and <b>+</b> to change the number of hidden layers (0 to 4) and the number of neurons in each layer. Click a layer's label to switch its activation between ReLU, Sigmoid and none (linear).</li>
-                    <li>Hover over a neuron to see what it responds to. With digits, you see the nine test images that activate it most, and a first-layer neuron also shows its weights as a 14×14 picture. With the point problems, you see the neuron's output at every point of the plane. Click a neuron to keep only its own connections visible.</li>
-                    <li>Keyboard shortcuts: <kbd>T</kbd> trains or pauses, <kbd>R</kbd> resets the network, <kbd>C</kbd> clears the pad, and <kbd>N</kbd> loads a new test example.</li>
+                    <li>Pick a problem, then press <b>Train</b>. Digits are 14×14 MNIST images; the other problems ask whether a point is pink or teal.</li>
+                    <li>Draw a digit, or click a point on either plot, to send it through the network.</li>
+                    <li>Change layers and neurons with <b>−</b> and <b>+</b>. Click a layer's label to change its activation.</li>
+                    <li>Hover over a neuron to see what it responds to. Click it to show only its connections.</li>
+                    <li>Keys: <kbd>T</kbd> train, <kbd>R</kbd> reset, <kbd>C</kbd> clear, <kbd>N</kbd> new example.</li>
                 </ul>
                 <h2>Things to try</h2>
                 <ul>
-                    <li>Remove every hidden layer and train on the digits. The model then becomes a logistic regression on raw pixels, and it still reaches about 90% accuracy.</li>
-                    <li>Remove every hidden layer and try Two clusters, then Circle and XOR. A network without hidden layers can only draw a straight boundary, so it solves the first problem and stays near 50% on the other two.</li>
-                    <li>Set every layer to none (linear) and train on Circle. Stacked linear layers collapse into a single linear layer, so the boundary stays straight however many layers you add.</li>
-                    <li>Hover over the neurons of the first hidden layer in a trained Circle or XOR network. Each one draws a single straight cut through the plane, and the later layers combine these cuts into curved regions.</li>
-                    <li>The Spiral is the hardest problem here. The default network needs a few hundred thousand examples, and you can watch the boundary slowly wind its way between the two arms.</li>
-                    <li>Compare a learning rate of 0.0001 with a rate of 1. The first barely moves, and the second can make training diverge.</li>
+                    <li>Remove all hidden layers. Circle and XOR fail, because the boundary can only be a straight line.</li>
+                    <li>Set every layer to none (linear). Adding layers no longer helps on Circle.</li>
+                    <li>Train the Spiral and watch the boundary slowly wind between the two arms.</li>
                 </ul>
             </section>
         </main>
