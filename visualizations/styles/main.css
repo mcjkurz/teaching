@@ -47,6 +47,22 @@ header p a:hover {
     text-decoration: underline;
 }
 
+/* Visualization groups */
+.group {
+    margin-bottom: 2.5rem;
+}
+
+.group h2 {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #888;
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid #e0e0e0;
+}
+
 /* Visualization list */
 .visualization-list {
     list-style: none;
