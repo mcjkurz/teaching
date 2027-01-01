@@ -117,7 +117,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">15 Jan</td>
       <td class="topic" rowspan="2">The Golden Age, East and West<span class="topic-note">The archetype of a lost paradise in the ancient Greco-Roman and Chinese myths of a “Golden Age,” a past era of profound peace and effortless abundance.</span></td>
-      <td><ul class="readings"><li><em>Book of Rites</em>, Chapter “The Operation of Rites” 《禮記·禮運》</li><li>(optional) Davide Napoli, “The Shape of Early Greek Utopia”</li><li>(optional) Cho-yun Hsu, “The Formation and Evolution of the Concept of State in Chinese Culture”</li></ul></td>
+      <td><ul class="readings"><li><em>Book of Rites</em>, Chapter “The Operation of Rites” 《禮記·禮運》</li><li>(optional) Cho-yun Hsu, “The Formation and Evolution of the Concept of State in Chinese Culture”</li><li>(optional) Davide Napoli, “The Shape of Early Greek Utopia”</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
