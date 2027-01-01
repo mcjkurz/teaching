@@ -116,12 +116,12 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">15 Jan</td>
       <td class="topic" rowspan="2">The Golden Age, East and West<span class="topic-note">The archetype of a lost paradise in the ancient Greco-Roman and Chinese myths of a “Golden Age,” a past era of profound peace and effortless abundance.</span></td>
-      <td><ul class="readings"><li><em>Book of Rites</em> 《禮記·禮運》 (“The Operation of Rites”)</li><li>(optional) Davide Napoli, “The Shape of Early Greek Utopia”</li><li>(optional) Cho-yun Hsu, “The Formation and Evolution of the Concept of State in Chinese Culture”</li></ul></td>
+      <td><ul class="readings"><li><em>Book of Rites</em>, Chapter “The Operation of Rites” 《禮記·禮運》</li><li>(optional) Davide Napoli, “The Shape of Early Greek Utopia”</li><li>(optional) Cho-yun Hsu, “The Formation and Evolution of the Concept of State in Chinese Culture”</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
       <td class="date">21 Jan</td>
-      <td><ul class="readings"><li>Hesiod, <em>Works and Days</em> 《工作與時日》</li></ul></td>
+      <td><ul class="readings"><li>Hesiod, <em>Works and Days</em></li></ul></td>
     </tr>
   </tbody>
   <tbody class="block-a">
@@ -130,12 +130,12 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">22 Jan</td>
       <td class="topic" rowspan="2">Governance by the Enlightened<span class="topic-note">Plato’s blueprint for a just state, the philosophical concept of the tripartite soul, and the rigorous education of the philosopher-kings.</span></td>
-      <td><ul class="readings"><li>Plato, <em>The Republic</em> 《理想國》 (Books I, II)</li><li>(optional) Julia Annas, <em>An Introduction to Plato’s Republic</em> (“The Good City”)</li><li>(optional) Karl Popper, <em>The Open Society and Its Enemies</em> (Vol. 1, Chapter 6: “Totalitarian Justice”)</li><li>(optional) Aristotle, <em>Politics</em> (Book II, critique of Plato’s ideal state)</li></ul></td>
+      <td><ul class="readings"><li>Plato, <em>The Republic</em> (Books I, II)</li><li>(optional) Julia Annas, <em>An Introduction to Plato’s Republic</em> (“The Good City”)</li><li>(optional) Karl Popper, <em>The Open Society and Its Enemies</em> (Vol. 1, Chapter 6: “Totalitarian Justice”)</li><li>(optional) Aristotle, <em>Politics</em> (Book II, critique of Plato’s ideal state)</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
       <td class="date">28 Jan</td>
-      <td><ul class="readings"><li>Plato, <em>The Republic</em> 《理想國》 (Books III, IV, VII)</li></ul></td>
+      <td><ul class="readings"><li>Plato, <em>The Republic</em> (Books III, IV, VII)</li></ul></td>
     </tr>
   </tbody>
   <tbody class="block-b">
@@ -144,7 +144,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">29 Jan</td>
       <td class="topic" rowspan="2">The City of God and the Pure Land<span class="topic-note">Salvation-oriented utopias: the Christian vision of the eternal City of God and the Buddhist conception of the Pure Land.</span></td>
-      <td><ul class="readings"><li>St. Augustine, <em>The City of God</em> 《上帝之城》 (short chapters on the Two Cities): Book I, Chapters 1 and 35; Book IV, Chapter 4; Book XI, Chapter 1; Book XIV, Chapters 1–4 and 28; Book XV, Chapter 4; Book XIX, Chapters 11–17 and 20–21; Book XXII, Chapters 29–30</li><li>(optional) The Bible, Book of Revelation (Chapters 21–22, on the New Jerusalem)</li><li>(optional) Martin Brauen, <em>Dreamworld Tibet: Western Illusions</em> (excerpts on Shambhala)</li></ul></td>
+      <td><ul class="readings"><li>St. Augustine, <em>The City of God</em> (short chapters on the Two Cities): Book I, Chapters 1 and 35; Book IV, Chapter 4; Book XI, Chapter 1; Book XIV, Chapters 1–4 and 28; Book XV, Chapter 4; Book XIX, Chapters 11–17 and 20–21; Book XXII, Chapters 29–30</li><li>(optional) The Bible, Book of Revelation (Chapters 21–22, on the New Jerusalem)</li><li>(optional) Martin Brauen, <em>Dreamworld Tibet: Western Illusions</em> (excerpts on Shambhala)</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
@@ -183,7 +183,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">19 Feb</td>
       <td class="topic" rowspan="2">Pastoral Dreams<span class="topic-note">The pastoral tradition as utopian longing: a retreat to a simplified, harmonious life in nature, away from urban and political corruption.</span></td>
-      <td><ul class="readings"><li>Raymond Williams, <em>The Country and the City</em> (Chapter 1)</li><li>Virgil, <em>Eclogues</em> 《牧歌》 (1 and 4)</li><li>The Bible 《聖經》 (Genesis 1–4)</li><li>(optional) Terry Gifford, <em>Pastoral</em> (Chapter 1: “Pastoral, Anti-Pastoral, and Post-Pastoral”)</li></ul></td>
+      <td><ul class="readings"><li>Raymond Williams, <em>The Country and the City</em> (Chapter 1)</li><li>Virgil, <em>Eclogues</em> (1 and 4)</li><li>The Bible (Genesis 1–4)</li><li>(optional) Terry Gifford, <em>Pastoral</em> (Chapter 1: “Pastoral, Anti-Pastoral, and Post-Pastoral”)</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
@@ -197,12 +197,12 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">26 Feb</td>
       <td class="topic" rowspan="2">Envisioning a Renaissance Utopia<span class="topic-note">The text that coined the term “utopia”: More’s complex vision of a society founded on communal ownership, reason, and social discipline.</span></td>
-      <td><ul class="readings"><li>Karl Mannheim, <em>Ideology and Utopia</em> (Chapter 4)</li><li>Thomas More, <em>Utopia</em> 《烏托邦》 (Book 1)</li><li>(optional) J. C. Davis, “More, Morton, and the Politics of Accommodation”</li></ul></td>
+      <td><ul class="readings"><li>Karl Mannheim, <em>Ideology and Utopia</em> (Chapter 4)</li><li>Thomas More, <em>Utopia</em> (Book 1)</li><li>(optional) J. C. Davis, “More, Morton, and the Politics of Accommodation”</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
       <td class="date">4 Mar</td>
-      <td><ul class="readings"><li>Thomas More, <em>Utopia</em> 《烏托邦》 (Book 2)</li></ul></td>
+      <td><ul class="readings"><li>Thomas More, <em>Utopia</em> (Book 2)</li></ul></td>
     </tr>
   </tbody>
   <tbody class="due">
@@ -238,7 +238,7 @@ Term 2, 2026–2027</p>
     <tr>
       <td>Tutorial</td>
       <td class="date">18 Mar</td>
-      <td><ul class="readings"><li>Henry David Thoreau, <em>Walden</em> 《瓦爾登湖》 (“Where I Lived,” “Solitude,” “Spring,” “Conclusion”; skim “Economy”)</li></ul></td>
+      <td><ul class="readings"><li>Henry David Thoreau, <em>Walden</em> (“Where I Lived,” “Solitude,” “Spring,” “Conclusion”; skim “Economy”)</li></ul></td>
     </tr>
   </tbody>
   <tbody class="block-a">
@@ -247,12 +247,12 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">19 Mar</td>
       <td class="topic" rowspan="2">Technological Utopia<span class="topic-note">Bellamy’s futuristic Boston: a technological and socialist vision of state-managed industrial efficiency and social equality.</span></td>
-      <td><ul class="readings"><li>Edward Bellamy, <em>Looking Backward</em> 《回顧》 (Chapters 1–12)</li><li>(optional) Howard P. Segal, <em>Technological Utopianism in American Culture</em></li></ul></td>
+      <td><ul class="readings"><li>Edward Bellamy, <em>Looking Backward</em> (Chapters 1–12)</li><li>(optional) Howard P. Segal, <em>Technological Utopianism in American Culture</em></li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
       <td class="date">25 Mar</td>
-      <td><ul class="readings"><li>Ray Bradbury, <em>Fahrenheit 451</em> 《華氏451度》 (full novel)</li></ul></td>
+      <td><ul class="readings"><li>Ray Bradbury, <em>Fahrenheit 451</em> (full novel)</li></ul></td>
     </tr>
   </tbody>
   <tbody class="makeup">
@@ -297,7 +297,7 @@ Term 2, 2026–2027</p>
     <tr>
       <td>Tutorial</td>
       <td class="date">15 Apr</td>
-      <td><ul class="readings"><li>Yevgeny Zamyatin, <em>We</em> 《我們》 (full novel, trans. Mirra Ginsburg)</li></ul></td>
+      <td><ul class="readings"><li>Yevgeny Zamyatin, <em>We</em> (full novel, trans. Mirra Ginsburg)</li></ul></td>
     </tr>
   </tbody>
   <tbody class="block-a">
@@ -306,7 +306,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">16 Apr</td>
       <td class="topic">Between <em>xiaoshuo</em> (“small talk”) and <em>dashuo</em> (“grand talk”)<span class="topic-note">Contemporary Chinese reflections on the utopian/dystopian impulse amid rapid modernization, social stratification, and technological change.</span></td>
-      <td><ul class="readings"><li>Wong Bik-wan, “Lost City” 黃碧雲〈失城〉</li><li>Hao Jingfang, “Folding Beijing” 郝景芳〈北京折疊〉</li><li>(optional) David Der-wei Wang, “The Panglossian Dream and Dark Consciousness”</li></ul></td>
+      <td><ul class="readings"><li>Wong Bik-wan, “Lost City” 黃碧雲〈失城〉</li><li>Hao Jingfang, “Folding Beijing” 郝景芳〈北京折疊〉</li><li>(optional) David Der-wei Wang, “The Panglossian Dream and Dark Consciousness”</li><li>(optional) Maciej Kurzynski, “Between the Not Yet and the And Yet”</li></ul></td>
     </tr>
   </tbody>
   <tbody class="due">
