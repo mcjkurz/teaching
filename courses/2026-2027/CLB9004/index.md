@@ -210,8 +210,8 @@ Term 2, 2026–2027</p>
     <tr>
       <td></td>
       <td></td>
-      <td class="date">5 Mar</td>
-      <td colspan="2">Midterm test (1 hour, in class), followed by the lecture</td>
+      <td class="date"><strong>5 Mar</strong></td>
+      <td colspan="2"><strong>Midterm test (1 hour, in class), followed by the lecture</strong></td>
     </tr>
   </tbody>
   <tbody class="block-a">
@@ -307,7 +307,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">16 Apr</td>
       <td class="topic">Between <em>xiaoshuo</em> (“small talk”) and <em>dashuo</em> (“grand talk”)<span class="topic-note">Contemporary Chinese reflections on the utopian/dystopian impulse amid rapid modernization, social stratification, and technological change.</span></td>
-      <td><ul class="readings"><li>Wong Bik-wan, “Lost City” 黃碧雲〈失城〉</li><li>Hao Jingfang, “Folding Beijing” 郝景芳〈北京折疊〉</li><li>(optional) David Der-wei Wang, “The Panglossian Dream and Dark Consciousness”</li><li>(optional) Maciej Kurzynski, “Between the Not Yet and the And Yet”</li></ul></td>
+      <td><ul class="readings"><li>Wong Bik-wan, “Lost City” 黃碧雲〈失城〉</li><li>(optional) Hao Jingfang, “Folding Beijing” 郝景芳〈北京折疊〉</li><li>(optional) David Der-wei Wang, “The Panglossian Dream and Dark Consciousness”</li><li>(optional) Maciej Kurzynski, “Between the Not Yet and the And Yet”</li></ul></td>
     </tr>
   </tbody>
   <tbody class="due">
