@@ -254,7 +254,7 @@ Term 2, 2026–2027</p>
     <tr>
       <td>Tutorial</td>
       <td class="date">25 Mar</td>
-      <td><ul class="readings"><li>Edward Bellamy, <em>Looking Backward</em> (Chapters 19, 25, 26, and 28)</li><li class="optional">(optional) Rokeya Sakhawat Hossain, “Sultana’s Dream”</li></ul></td>
+      <td><ul class="readings"><li>Edward Bellamy, <em>Looking Backward</em> (Chapters 19, 25, 26, and 28)</li></ul></td>
     </tr>
   </tbody>
   <tbody class="block-b">
@@ -268,7 +268,7 @@ Term 2, 2026–2027</p>
       <td>Tutorial</td>
       <td class="date">1 Apr</td>
       <td class="topic">The Country of Gentlemen</td>
-      <td><ul class="readings"><li>Li Ruzhen, <em>Flowers in the Mirror</em> 李汝珍《鏡花緣》 (Chapters 11–12, on the Country of Gentlemen 君子國)</li></ul></td>
+      <td><ul class="readings"><li>Li Ruzhen, <em>Flowers in the Mirror</em> 李汝珍《鏡花緣》 (Chapters 11–12, on the Country of Gentlemen 君子國)</li><li class="optional">(optional) Rokeya Sakhawat Hossain, “Sultana’s Dream”</li></ul></td>
     </tr>
   </tbody>
   <tbody class="block-a">
