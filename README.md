@@ -8,6 +8,7 @@ Course materials and interactive visualizations for teaching machine learning co
 
 - [CHI4335 (2026–2027)](https://mcjkurz.github.io/teaching/courses/2026-2027/CHI4335/) — Special Topics in Comparative Literature: Facing the Extreme
 - [CLB9004 (2026–2027)](https://mcjkurz.github.io/teaching/courses/2026-2027/CLB9004/) — Topics in World Literature: Literary Utopianism
+- [CHI505 (2026–2027)](https://mcjkurz.github.io/teaching/courses/2026-2027/CHI505/) — Special Topics in Modern Literature in Chinese: Writing Disappearance
 
 ## Visualizations
 

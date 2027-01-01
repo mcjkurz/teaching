@@ -22,4 +22,8 @@ title: 2026–2027
     <a href="{{ '/courses/2026-2027/CLB9004/' | relative_url }}">CLB9004</a>
     <span class="description">Topics in World Literature: Literary Utopianism</span>
   </li>
+  <li>
+    <a href="{{ '/courses/2026-2027/CHI505/' | relative_url }}">CHI505</a>
+    <span class="description">Special Topics in Modern Literature in Chinese: Writing Disappearance</span>
+  </li>
 </ul>

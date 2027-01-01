@@ -83,7 +83,7 @@ Term 2, 2026–2027</p>
 <li>How are gender roles constructed?</li>
 <li>Is the vision practical or purely theoretical?</li>
 </ul>
-<p><strong>3. Midterm test.</strong> Students will write a short paper in English in class (1 hour). The test covers the pre-modern tradition, i.e. all material before Thomas More (Weeks 1–7).</p>
+<p><strong>3. Midterm test.</strong> Students will write a short paper in English in class (1 hour). The test covers the pre-modern tradition, i.e. all material before Thomas More (Weeks 2–7).</p>
 <p><strong>4. Final exam.</strong> A two-hour written exam in English. Students will choose one of three questions and answer it in a well-structured essay that compares primary texts from the course. Phones, computers, and other external help are not allowed.</p>
 
 <h2>Class Schedule</h2>
