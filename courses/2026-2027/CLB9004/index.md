@@ -5,8 +5,9 @@ title: CLB9004
 
 <style>
 main table.schedule .topic-note { display: block; margin-top: 0.35rem; font-size: 0.8rem; line-height: 1.45; color: #666; }
-main table.schedule th:nth-child(4) { width: 27%; }
-main table.schedule th:nth-child(5) { width: 43%; }
+main table.schedule th:nth-child(3) { width: 8.5%; }
+main table.schedule th:nth-child(4) { width: 28%; }
+main table.schedule th:nth-child(5) { width: 45.5%; }
 main ul.bibliography { list-style: none; margin-left: 0; }
 main ul.bibliography li { padding-left: 1.5rem; text-indent: -1.5rem; }
 </style>
@@ -156,7 +157,7 @@ Term 2, 2026–2027</p>
     <tr>
       <td class="week">5</td>
       <td></td>
-      <td class="date">5 &amp; 11 Feb</td>
+      <td class="date">5 Feb<br>11 Feb</td>
       <td colspan="2">No class (Chinese New Year holidays)</td>
     </tr>
   </tbody>
@@ -252,7 +253,7 @@ Term 2, 2026–2027</p>
     <tr>
       <td>Tutorial</td>
       <td class="date">25 Mar</td>
-      <td><ul class="readings"><li>Ray Bradbury, <em>Fahrenheit 451</em> (full novel)</li></ul></td>
+      <td><ul class="readings"><li>Edward Bellamy, <em>Looking Backward</em> (Chapters 19, 25, 26, and 28)</li></ul></td>
     </tr>
   </tbody>
   <tbody class="makeup">
@@ -292,7 +293,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">9 Apr</td>
       <td class="topic" rowspan="2">Challenging the Utopian Ideal<span class="topic-note">The modern dystopia as a critique of utopian aspirations: Zamyatin’s satire of totalizing rational control and collectivism.</span></td>
-      <td><ul class="readings"><li>Ursula K. Le Guin, “The Ones Who Walk Away from Omelas”</li><li>Krishan Kumar, <em>Utopia and Anti-Utopia in Modern Times</em> (excerpts)</li><li>(optional) George Orwell, “Review of ‘We’ by E. I. Zamyatin”</li></ul></td>
+      <td><ul class="readings"><li>Ursula K. Le Guin, “The Ones Who Walk Away from Omelas”</li><li>Krishan Kumar, <em>Utopia and Anti-Utopia in Modern Times</em> (excerpts)</li><li>(optional) George Orwell, “Review of ‘We’ by E. I. Zamyatin”</li><li>(optional) Ray Bradbury, <em>Fahrenheit 451</em></li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
