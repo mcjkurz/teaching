@@ -55,7 +55,7 @@ Term 2, 2026–2027</p>
 <thead><tr><th>Component</th><th>Weight</th></tr></thead>
 <tbody>
 <tr><td>In-class participation</td><td>15%</td></tr>
-<tr><td>Oral presentation (group)</td><td>20%</td></tr>
+<tr><td>Oral presentation (1)</td><td>20%</td></tr>
 <tr><td>Midterm test (in class)</td><td>25%</td></tr>
 <tr><td>Final paper</td><td>40%</td></tr>
 </tbody>
@@ -69,8 +69,8 @@ Term 2, 2026–2027</p>
 <p>Students may use artificial intelligence (AI) when completing assignments for this course. However, every such use must be explicitly documented. Any assignment completed with the assistance of an AI tool must include a statement identifying the tool and explaining how it was employed. AI-generated output may not be reproduced in submitted work, whether verbatim or with only superficial modifications. Doing so constitutes academic misconduct and will affect the assessment of the work.</p>
 
 <h2>Course Design</h2>
-<p><strong>1. Lectures and tutorials.</strong> Each lecture focuses on the historical context and theoretical framework of a specific utopian or dystopian text. During tutorial sessions, students will collaborate in small teams (2–3 members) to deliver oral presentations on selected primary texts.</p>
-<p><strong>2. Presentations.</strong> Presentations must demonstrate close reading skills, utilizing judiciously chosen quotations. Groups should address questions such as:</p>
+<p><strong>1. Lectures and tutorials.</strong> Each lecture focuses on the historical context and theoretical framework of a specific utopian or dystopian text. During tutorial sessions, students will deliver oral presentations on selected primary texts.</p>
+<p><strong>2. Presentations.</strong> Each student gives <strong>one</strong> presentation during the term, working in pairs (or individually where numbers require it). Presentations must demonstrate close reading skills, utilizing judiciously chosen quotations. Presenters should address questions such as:</p>
 <ul>
 <li>What constitutes “the good life” in this vision?</li>
 <li>Which societal issues does this vision rectify, and which does it ignore?</li>
@@ -122,7 +122,7 @@ Term 2, 2026–2027</p>
     <tr>
       <td>Tutorial</td>
       <td class="date">21 Jan</td>
-      <td><ul class="readings"><li>Hesiod, <em>Works and Days</em></li></ul></td>
+      <td><ul class="readings"><li>Hesiod, <em>Works and Days</em> (no presentation)</li></ul></td>
     </tr>
   </tbody>
   <tbody class="block-a">
@@ -203,7 +203,7 @@ Term 2, 2026–2027</p>
     <tr>
       <td>Tutorial</td>
       <td class="date">4 Mar</td>
-      <td><ul class="readings"><li>Thomas More, <em>Utopia</em> (Book 2)</li></ul></td>
+      <td><ul class="readings"><li>Thomas More, <em>Utopia</em> (Book 2; no presentation)</li></ul></td>
     </tr>
   </tbody>
   <tbody class="due">
