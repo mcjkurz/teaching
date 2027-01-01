@@ -15,4 +15,4 @@ Structure (44 slides, each with one quotation or a few bullet points and one ima
 
 When opened from a local file, the clip buttons open YouTube in a new tab. Names of modern scholars are written in Latin script.
 
-Historical photographs (Paris, Texas 1893; Waco 1916; Duluth 1920; Omaha 1919; Marion 1930) come from the Library of Congress and Wikimedia Commons and are captioned with the victims' names. Text versions of the readings are in `misc/racial-violence/txt/` (`hale.txt`, `fanon.txt`, `sontag.txt`). All images are in `img/`.
+Historical photographs (Paris, Texas 1893; Waco 1916; Duluth 1920; Omaha 1919; Marion 1930) come from the Library of Congress and Wikimedia Commons and are captioned with the victims' names. Text versions of the readings are in `misc/courses/CHI4335/lectures/week-12-racial-violence/txt/` (`hale.txt`, `fanon.txt`, `sontag.txt`). All images are in `img/`.

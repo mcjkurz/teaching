@@ -115,8 +115,8 @@ Term 2, 2026–2027</p>
       <td class="week" rowspan="2">2</td>
       <td>Lecture</td>
       <td class="date">15 Jan</td>
-      <td class="topic" rowspan="2">Reminiscing about the Golden Age<span class="topic-note">The archetype of a lost paradise in the ancient Greco-Roman and Chinese myths of a “Golden Age,” a past era of profound peace and effortless abundance.</span></td>
-      <td><ul class="readings"><li>Davide Napoli, “The Shape of Early Greek Utopia”</li><li><em>Book of Rites</em> 《禮記·禮運》 (“The Operation of Rites”)</li><li>(optional) Cho-yun Hsu, “The Formation and Evolution of the Concept of State in Chinese Culture”</li></ul></td>
+      <td class="topic" rowspan="2">The Golden Age, East and West<span class="topic-note">The archetype of a lost paradise in the ancient Greco-Roman and Chinese myths of a “Golden Age,” a past era of profound peace and effortless abundance.</span></td>
+      <td><ul class="readings"><li><em>Book of Rites</em> 《禮記·禮運》 (“The Operation of Rites”)</li><li>(optional) Davide Napoli, “The Shape of Early Greek Utopia”</li><li>(optional) Cho-yun Hsu, “The Formation and Evolution of the Concept of State in Chinese Culture”</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
@@ -130,7 +130,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">22 Jan</td>
       <td class="topic" rowspan="2">Governance by the Enlightened<span class="topic-note">Plato’s blueprint for a just state, the philosophical concept of the tripartite soul, and the rigorous education of the philosopher-kings.</span></td>
-      <td><ul class="readings"><li>Julia Annas, <em>An Introduction to Plato’s Republic</em> (“The Good City”)</li><li>Plato, <em>The Republic</em> 《理想國》 (Books I, II)</li><li>(optional) Karl Popper, <em>The Open Society and Its Enemies</em> (Vol. 1, Chapter 6: “Totalitarian Justice”)</li><li>(optional) Aristotle, <em>Politics</em> (Book II, critique of Plato’s ideal state)</li></ul></td>
+      <td><ul class="readings"><li>Plato, <em>The Republic</em> 《理想國》 (Books I, II)</li><li>(optional) Julia Annas, <em>An Introduction to Plato’s Republic</em> (“The Good City”)</li><li>(optional) Karl Popper, <em>The Open Society and Its Enemies</em> (Vol. 1, Chapter 6: “Totalitarian Justice”)</li><li>(optional) Aristotle, <em>Politics</em> (Book II, critique of Plato’s ideal state)</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
@@ -173,8 +173,8 @@ Term 2, 2026–2027</p>
       <td class="week">6</td>
       <td>Tutorial</td>
       <td class="date">18 Feb</td>
-      <td class="topic">Pastoral Dreams</td>
-      <td><ul class="readings"><li><em>Dao De Jing</em> 《道德經》 (Chapters 3, 8, 18, 32, 80)</li></ul></td>
+      <td class="topic">Discussion session</td>
+      <td><ul class="readings"><li>Isaiah Berlin, “The Pursuit of the Ideal,” in <em>The Crooked Timber of Humanity</em> (Chapter 1; no presentation)</li></ul></td>
     </tr>
   </tbody>
   <tbody class="block-a">
@@ -188,7 +188,7 @@ Term 2, 2026–2027</p>
     <tr>
       <td>Tutorial</td>
       <td class="date">25 Feb</td>
-      <td><ul class="readings"><li>Tao Yuanming, “The Peach Blossom Spring” 陶淵明〈桃花源記〉</li></ul></td>
+      <td><ul class="readings"><li><em>Dao De Jing</em> 《道德經》 (Chapters 3, 8, 18, 32, 80)</li><li>Tao Yuanming, “The Peach Blossom Spring” 陶淵明〈桃花源記〉 (prose) and 〈桃花源詩〉 (poem)</li></ul></td>
     </tr>
   </tbody>
   <tbody class="block-b">
@@ -246,13 +246,13 @@ Term 2, 2026–2027</p>
       <td class="week" rowspan="2">11</td>
       <td>Lecture</td>
       <td class="date">19 Mar</td>
-      <td class="topic" rowspan="2">Reimagining Modern China<span class="topic-note">Kang Youwei’s proposal to abolish all social, political, and even familial boundaries to create a unified world.</span></td>
-      <td><ul class="readings"><li>Kang Youwei, <em>Book of Great Harmony</em> 康有為《大同書》 (excerpts: Abolishing National, Class, and Family Boundaries)</li></ul></td>
+      <td class="topic" rowspan="2">Technological Utopia<span class="topic-note">Bellamy’s futuristic Boston: a technological and socialist vision of state-managed industrial efficiency and social equality.</span></td>
+      <td><ul class="readings"><li>Edward Bellamy, <em>Looking Backward</em> 《回顧》 (Chapters 1–12)</li><li>(optional) Howard P. Segal, <em>Technological Utopianism in American Culture</em></li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
       <td class="date">25 Mar</td>
-      <td><ul class="readings"><li>Liang Qichao, <em>The Future of New China</em> 梁啟超《新中國未來記》</li></ul></td>
+      <td><ul class="readings"><li>Ray Bradbury, <em>Fahrenheit 451</em> 《華氏451度》 (full novel)</li></ul></td>
     </tr>
   </tbody>
   <tbody class="makeup">
@@ -268,8 +268,8 @@ Term 2, 2026–2027</p>
       <td class="week">12</td>
       <td>Tutorial</td>
       <td class="date">1 Apr</td>
-      <td class="topic">Reimagining Modern China</td>
-      <td><ul class="readings"><li>Liang Qichao, <em>On the New People</em> 梁啟超《新民說》 (excerpts)</li></ul></td>
+      <td class="topic">The Country of Gentlemen</td>
+      <td><ul class="readings"><li>Li Ruzhen, <em>Flowers in the Mirror</em> 李汝珍《鏡花緣》 (Chapters 11–12, on the Country of Gentlemen 君子國)</li></ul></td>
     </tr>
   </tbody>
   <tbody class="block-a">
@@ -277,13 +277,13 @@ Term 2, 2026–2027</p>
       <td class="week" rowspan="2">13</td>
       <td>Lecture</td>
       <td class="date">2 Apr</td>
-      <td class="topic" rowspan="2">Technological Utopia<span class="topic-note">Bellamy’s futuristic Boston: a technological and socialist vision of state-managed industrial efficiency and social equality.</span></td>
-      <td><ul class="readings"><li>Edward Bellamy, <em>Looking Backward</em> 《回顧》 (Chapters 1–12)</li><li>(optional) Howard P. Segal, <em>Technological Utopianism in American Culture</em></li></ul></td>
+      <td class="topic" rowspan="2">Reimagining Modern China<span class="topic-note">Kang Youwei’s proposal to abolish all social, political, and even familial boundaries to create a unified world.</span></td>
+      <td><ul class="readings"><li>Kang Youwei, <em>Book of Great Harmony</em> 康有為《大同書》 (excerpts: Abolishing National, Class, and Family Boundaries)</li><li>(optional) Liang Qichao, <em>On the New People</em> 梁啟超《新民說》 (excerpts)</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
       <td class="date">8 Apr</td>
-      <td><ul class="readings"><li>Ray Bradbury, <em>Fahrenheit 451</em> 《華氏451度》 (full novel)</li></ul></td>
+      <td><ul class="readings"><li>Liang Qichao, <em>The Future of New China</em> 梁啟超《新中國未來記》</li></ul></td>
     </tr>
   </tbody>
   <tbody class="block-b">

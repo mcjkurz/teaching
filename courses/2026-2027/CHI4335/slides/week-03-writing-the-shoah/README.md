@@ -2,7 +2,7 @@
 
 Open `index.html` in a browser. Keys: ← → step, 1–5 sections, G go to slide, L laser pointer, F fullscreen.
 
-Converted from `misc/extreme_2026-2027/Extreme 2026-2027 Slides Week 3.pdf` (18 slides, all ported in order; long quotations are split over two slides). Simplified-character quotations are converted to traditional characters.
+Converted from `misc/courses/CHI4335/original-slides/Extreme 2026-2027 Slides Week 3.pdf` (18 slides, all ported in order; long quotations are split over two slides). Simplified-character quotations are converted to traditional characters.
 
 Reading: 房春光〈寫還是不寫，這是個問題：納粹大屠殺早期見證文學的書寫語境〉，《外國文學》2020年第3期，頁154–164. Tutorial: 埃利·維瑟爾《夜》.
 
