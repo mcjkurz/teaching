@@ -63,7 +63,7 @@ Term 2, 2026–2027</p>
 <p><strong>Grading scale:</strong> A 85%–100%; A− 80%–84%; B+ 75%–79%; B 70%–74%; B− 65%–69%; C+ 60%–64%; C 55%–59%; C− 50%–54%; D+ 45%–49%; D 40%–44%; F 0%–39%</p>
 
 <h2>Attendance Policy</h2>
-<p>Students are expected to attend all lectures and tutorials. <strong>One</strong> unexcused absence is permitted without penalty. Beyond the first allowance, every unexcused absence will result in a 10% deduction from the participation grade. If a student misses more than eight (8) meetings, they will automatically fail the course. Please arrive on time, having read the assigned materials, and be ready to defend your views.</p>
+<p>Students are expected to attend all lectures and tutorials. <strong>One</strong> unexcused absence is permitted without penalty. Beyond the first allowance, every unexcused absence will result in a 10% deduction from the participation grade. If a student misses more than eight (8) meetings, they will automatically fail the course. Lectures and tutorials are counted as separate meetings. Please arrive on time, having read the assigned materials, and be ready to defend your views.</p>
 
 <h2>AI Policy</h2>
 <p>Students may use artificial intelligence (AI) when completing assignments for this course. However, every such use must be explicitly documented. Any assignment completed with the assistance of an AI tool must include a statement identifying the tool and explaining how it was employed. AI-generated output may not be reproduced in submitted work, whether verbatim or with only superficial modifications. Doing so constitutes academic misconduct and will affect the assessment of the work.</p>
