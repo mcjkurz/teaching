@@ -18,4 +18,8 @@ title: 2026–2027
     <a href="{{ '/courses/2026-2027/CHI4335/' | relative_url }}">CHI4335</a>
     <span class="description">Special Topics in Comparative Literature: Facing the Extreme</span>
   </li>
+  <li>
+    <a href="{{ '/courses/2026-2027/CLB9004/' | relative_url }}">CLB9004</a>
+    <span class="description">Topics in World Literature: Literary Utopianism</span>
+  </li>
 </ul>
