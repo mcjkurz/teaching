@@ -85,6 +85,7 @@ Term 2, 2026–2027</p>
 
 <h2>Class Schedule</h2>
 <p>Lectures take place on Fridays. The tutorials on the following Thursday belong to the same week of the schedule.</p>
+<p>All readings are required unless marked “(optional).” Students are strongly encouraged to consult the optional texts before class as well.</p>
 
 <div class="table-scroll">
 <table class="schedule">
@@ -103,7 +104,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">8 Jan</td>
       <td class="topic" rowspan="2">Introduction<span class="topic-note">The function of utopian thought, contrasting foundational views on ideal societies, and the relationship between narrative structure and utopian visions.</span></td>
-      <td><ul class="readings"><li>Gary Saul Morson, <em>Narrative and Freedom</em> (“Prelude: Process and Product,” pp. 17–41)</li><li>Russell Jacoby, <em>Picture Imperfect</em> (Chapter 1: “An Anarchic Breeze,” pp. 1–36)</li></ul></td>
+      <td><ul class="readings"><li>Gary Saul Morson, <em>Narrative and Freedom</em> (“Prelude: Process and Product,” pp. 17–41)</li><li>(optional) Russell Jacoby, <em>Picture Imperfect</em> (Chapter 1: “An Anarchic Breeze,” pp. 1–36)</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
