@@ -8,6 +8,8 @@ main table.schedule .topic-note { display: block; margin-top: 0.35rem; font-size
 main table.schedule th:nth-child(3) { width: 8.5%; }
 main table.schedule th:nth-child(4) { width: 28%; }
 main table.schedule th:nth-child(5) { width: 45.5%; }
+main table.schedule li.optional { color: #707070; }
+main table.schedule tr.holiday td:not(.week) { background: #fff5f5; color: #c00; }
 main ul.bibliography { list-style: none; margin-left: 0; }
 main ul.bibliography li { padding-left: 1.5rem; text-indent: -1.5rem; }
 </style>
@@ -57,7 +59,7 @@ Term 2, 2026–2027</p>
 <tr><td>In-class participation</td><td>15%</td></tr>
 <tr><td>Oral presentation (1)</td><td>20%</td></tr>
 <tr><td>Midterm test (in class)</td><td>25%</td></tr>
-<tr><td>Final paper</td><td>40%</td></tr>
+<tr><td>Final exam</td><td>40%</td></tr>
 </tbody>
 </table>
 <p><strong>Grading scale:</strong> A 85%–100%; A− 80%–84%; B+ 75%–79%; B 70%–74%; B− 65%–69%; C+ 60%–64%; C 55%–59%; C− 50%–54%; D+ 45%–49%; D 40%–44%; F 0%–39%</p>
@@ -70,7 +72,7 @@ Term 2, 2026–2027</p>
 
 <h2>Course Design</h2>
 <p><strong>1. Lectures and tutorials.</strong> Each lecture focuses on the historical context and theoretical framework of a specific utopian or dystopian text. During tutorial sessions, students will deliver oral presentations on selected primary texts.</p>
-<p><strong>2. Presentations.</strong> Each student gives <strong>one</strong> presentation during the term, working in pairs (or individually where numbers require it). Presentations must demonstrate close reading skills, utilizing judiciously chosen quotations. Presenters should address questions such as:</p>
+<p><strong>2. Presentations.</strong> Each student gives <strong>one</strong> presentation during the term, working in pairs (or individually where numbers require it). Each presentation lasts 20 minutes and is followed by Q&amp;A. Presentations must demonstrate close reading skills, utilizing judiciously chosen quotations. Presenters should address questions such as:</p>
 <ul>
 <li>What constitutes “the good life” in this vision?</li>
 <li>Which societal issues does this vision rectify, and which does it ignore?</li>
@@ -81,7 +83,8 @@ Term 2, 2026–2027</p>
 <li>How are gender roles constructed?</li>
 <li>Is the vision practical or purely theoretical?</li>
 </ul>
-<p><strong>3. Midterm test.</strong> Students will write a short paper in English in class (1 hour).</p>
+<p><strong>3. Midterm test.</strong> Students will write a short paper in English in class (1 hour). The test covers the pre-modern tradition, i.e. all material before Thomas More (Weeks 1–7).</p>
+<p><strong>4. Final exam.</strong> A two-hour written exam in English. Students will choose one of three questions and answer it in a well-structured essay that compares primary texts from the course. Phones, computers, and other external help are not allowed.</p>
 
 <h2>Class Schedule</h2>
 <p>Lectures take place on Fridays. The tutorials on the following Thursday belong to the same week of the schedule.</p>
@@ -104,7 +107,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">8 Jan</td>
       <td class="topic" rowspan="2">Introduction<span class="topic-note">The function of utopian thought, contrasting foundational views on ideal societies, and the relationship between narrative structure and utopian visions.</span></td>
-      <td><ul class="readings"><li>Gary Saul Morson, <em>Narrative and Freedom</em> (“Prelude: Process and Product,” pp. 17–41)</li><li>(optional) Russell Jacoby, <em>Picture Imperfect</em> (Chapter 1: “An Anarchic Breeze,” pp. 1–36)</li></ul></td>
+      <td><ul class="readings"><li>Gary Saul Morson, <em>Narrative and Freedom</em> (“Prelude: Process and Product,” pp. 17–41)</li><li class="optional">(optional) Russell Jacoby, <em>Picture Imperfect</em> (Chapter 1: “An Anarchic Breeze,” pp. 1–36)</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
@@ -118,7 +121,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">15 Jan</td>
       <td class="topic" rowspan="2">The Golden Age, East and West<span class="topic-note">The archetype of a lost paradise in the ancient Greco-Roman and Chinese myths of a “Golden Age,” a past era of profound peace and effortless abundance.</span></td>
-      <td><ul class="readings"><li><em>Book of Rites</em>, Chapter “The Operation of Rites” 《禮記·禮運》</li><li>(optional) Cho-yun Hsu, “The Formation and Evolution of the Concept of State in Chinese Culture”</li><li>(optional) Davide Napoli, “The Shape of Early Greek Utopia”</li></ul></td>
+      <td><ul class="readings"><li><em>Book of Rites</em>, Chapter “The Operation of Rites” 《禮記·禮運》</li><li class="optional">(optional) Cho-yun Hsu, “The Formation and Evolution of the Concept of State in Chinese Culture”</li><li class="optional">(optional) Davide Napoli, “The Shape of Early Greek Utopia”</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
@@ -132,7 +135,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">22 Jan</td>
       <td class="topic" rowspan="2">Governance by the Enlightened<span class="topic-note">Plato’s blueprint for a just state, the philosophical concept of the tripartite soul, and the rigorous education of the philosopher-kings.</span></td>
-      <td><ul class="readings"><li>Plato, <em>The Republic</em> (Books I, II)</li><li>(optional) Julia Annas, <em>An Introduction to Plato’s Republic</em> (“The Good City”)</li><li>(optional) Karl Popper, <em>The Open Society and Its Enemies</em> (Vol. 1, Chapter 6: “Totalitarian Justice”)</li><li>(optional) Aristotle, <em>Politics</em> (Book II, critique of Plato’s ideal state)</li></ul></td>
+      <td><ul class="readings"><li>Plato, <em>The Republic</em> (Books I, II)</li><li class="optional">(optional) Julia Annas, <em>An Introduction to Plato’s Republic</em> (“The Good City”)</li><li class="optional">(optional) Karl Popper, <em>The Open Society and Its Enemies</em> (Vol. 1, Chapter 6: “Totalitarian Justice”)</li><li class="optional">(optional) Aristotle, <em>Politics</em> (Book II, critique of Plato’s ideal state)</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
@@ -146,7 +149,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">29 Jan</td>
       <td class="topic" rowspan="2">The City of God and the Pure Land<span class="topic-note">Salvation-oriented utopias: the Christian vision of the eternal City of God and the Buddhist conception of the Pure Land.</span></td>
-      <td><ul class="readings"><li>St. Augustine, <em>The City of God</em> (short chapters on the Two Cities): Book I, Chapters 1 and 35; Book IV, Chapter 4; Book XI, Chapter 1; Book XIV, Chapters 1–4 and 28; Book XV, Chapter 4; Book XIX, Chapters 11–17 and 20–21; Book XXII, Chapters 29–30</li><li>(optional) The Bible, Book of Revelation (Chapters 21–22, on the New Jerusalem)</li><li>(optional) Martin Brauen, <em>Dreamworld Tibet: Western Illusions</em> (excerpts on Shambhala)</li></ul></td>
+      <td><ul class="readings"><li>St. Augustine, <em>The City of God</em> (short chapters on the Two Cities): Book I, Chapters 1 and 35; Book IV, Chapter 4; Book XI, Chapter 1; Book XIV, Chapters 1–4 and 28; Book XV, Chapter 4; Book XIX, Chapters 11–17 and 20–21; Book XXII, Chapters 29–30</li><li class="optional">(optional) The Bible, Book of Revelation (Chapters 21–22, on the New Jerusalem)</li><li class="optional">(optional) Martin Brauen, <em>Dreamworld Tibet: Western Illusions</em> (excerpts on Shambhala)</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
@@ -159,20 +162,17 @@ Term 2, 2026–2027</p>
       <td class="week">5</td>
       <td></td>
       <td class="date">5 Feb<br>11 Feb</td>
-      <td colspan="2">No class (Chinese New Year holidays)</td>
-    </tr>
-  </tbody>
-  <tbody class="makeup">
-    <tr>
-      <td class="week">6</td>
-      <td></td>
-      <td class="date">12 Feb</td>
-      <td colspan="2">No class (Chinese New Year holidays)</td>
+      <td colspan="2">No class (Lunar New Year holidays)</td>
     </tr>
   </tbody>
   <tbody class="block-b">
+    <tr class="holiday">
+      <td class="week" rowspan="2">6</td>
+      <td>Lecture</td>
+      <td class="date">12 Feb</td>
+      <td colspan="2">No class (Lunar New Year holidays)</td>
+    </tr>
     <tr>
-      <td class="week">6</td>
       <td>Tutorial</td>
       <td class="date">18 Feb</td>
       <td class="topic">Discussion session</td>
@@ -185,7 +185,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">19 Feb</td>
       <td class="topic" rowspan="2">Pastoral Dreams<span class="topic-note">The pastoral tradition as utopian longing: a retreat to a simplified, harmonious life in nature, away from urban and political corruption.</span></td>
-      <td><ul class="readings"><li>Raymond Williams, <em>The Country and the City</em> (Chapter 1)</li><li>Virgil, <em>Eclogues</em> (1 and 4)</li><li>The Bible (Genesis 1–4)</li><li>(optional) Terry Gifford, <em>Pastoral</em> (Chapter 1: “Pastoral, Anti-Pastoral, and Post-Pastoral”)</li></ul></td>
+      <td><ul class="readings"><li>Raymond Williams, <em>The Country and the City</em> (Chapter 1)</li><li>Virgil, <em>Eclogues</em> (1 and 4)</li><li>The Bible (Genesis 1–4)</li><li class="optional">(optional) Terry Gifford, <em>Pastoral</em> (Chapter 1: “Pastoral, Anti-Pastoral, and Post-Pastoral”)</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
@@ -199,7 +199,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">26 Feb</td>
       <td class="topic" rowspan="2">Envisioning a Renaissance Utopia<span class="topic-note">The text that coined the term “utopia”: More’s complex vision of a society founded on communal ownership, reason, and social discipline.</span></td>
-      <td><ul class="readings"><li>Karl Mannheim, <em>Ideology and Utopia</em> (Chapter 4)</li><li>Thomas More, <em>Utopia</em> (Book 1)</li><li>(optional) J. C. Davis, “More, Morton, and the Politics of Accommodation”</li></ul></td>
+      <td><ul class="readings"><li>Karl Mannheim, <em>Ideology and Utopia</em> (Chapter 4)</li><li>Thomas More, <em>Utopia</em> (Book 1)</li><li class="optional">(optional) J. C. Davis, “More, Morton, and the Politics of Accommodation”</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
@@ -235,7 +235,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">12 Mar</td>
       <td class="topic" rowspan="2">Utopia in the American Wilderness<span class="topic-note">The American Transcendentalist experiment: Thoreau’s retreat to nature as a critique of industrial society and a search for self-sufficiency.</span></td>
-      <td><ul class="readings"><li>Leo Marx, <em>The Machine in the Garden</em> (excerpts)</li><li>(optional) Ralph Waldo Emerson, “Self-Reliance”</li><li>(optional) Sterling F. Delano, <em>Brook Farm: The Dark Side of Utopia</em></li></ul></td>
+      <td><ul class="readings"><li>Leo Marx, <em>The Machine in the Garden</em> (excerpts)</li><li class="optional">(optional) Ralph Waldo Emerson, “Self-Reliance”</li><li class="optional">(optional) Sterling F. Delano, <em>Brook Farm: The Dark Side of Utopia</em></li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
@@ -249,25 +249,22 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">19 Mar</td>
       <td class="topic" rowspan="2">Technological Utopia<span class="topic-note">Bellamy’s futuristic Boston: a technological and socialist vision of state-managed industrial efficiency and social equality.</span></td>
-      <td><ul class="readings"><li>Edward Bellamy, <em>Looking Backward</em> (Chapters 1–12)</li><li>(optional) Howard P. Segal, <em>Technological Utopianism in American Culture</em></li></ul></td>
+      <td><ul class="readings"><li>Edward Bellamy, <em>Looking Backward</em> (Chapters 1–12)</li><li class="optional">(optional) Howard P. Segal, <em>Technological Utopianism in American Culture</em></li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
       <td class="date">25 Mar</td>
-      <td><ul class="readings"><li>Edward Bellamy, <em>Looking Backward</em> (Chapters 19, 25, 26, and 28)</li></ul></td>
-    </tr>
-  </tbody>
-  <tbody class="makeup">
-    <tr>
-      <td class="week">12</td>
-      <td></td>
-      <td class="date">26 Mar</td>
-      <td colspan="2">No class (Good Friday)</td>
+      <td><ul class="readings"><li>Edward Bellamy, <em>Looking Backward</em> (Chapters 19, 25, 26, and 28)</li><li class="optional">(optional) Rokeya Sakhawat Hossain, “Sultana’s Dream”</li></ul></td>
     </tr>
   </tbody>
   <tbody class="block-b">
+    <tr class="holiday">
+      <td class="week" rowspan="2">12</td>
+      <td>Lecture</td>
+      <td class="date">26 Mar</td>
+      <td colspan="2">No class (Good Friday)</td>
+    </tr>
     <tr>
-      <td class="week">12</td>
       <td>Tutorial</td>
       <td class="date">1 Apr</td>
       <td class="topic">The Country of Gentlemen</td>
@@ -280,7 +277,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">2 Apr</td>
       <td class="topic" rowspan="2">Reimagining Modern China<span class="topic-note">Kang Youwei’s proposal to abolish all social, political, and even familial boundaries to create a unified world.</span></td>
-      <td><ul class="readings"><li>Kang Youwei, <em>Book of Great Harmony</em> 康有為《大同書》 (excerpts: Abolishing National, Class, and Family Boundaries)</li><li>(optional) Liang Qichao, <em>On the New People</em> 梁啟超《新民說》 (excerpts)</li></ul></td>
+      <td><ul class="readings"><li>Kang Youwei, <em>Book of Great Harmony</em> 康有為《大同書》 (excerpts: Abolishing National, Class, and Family Boundaries)</li><li class="optional">(optional) Liang Qichao, <em>On the New People</em> 梁啟超《新民說》 (excerpts)</li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
@@ -294,7 +291,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">9 Apr</td>
       <td class="topic" rowspan="2">Challenging the Utopian Ideal<span class="topic-note">The modern dystopia as a critique of utopian aspirations: Zamyatin’s satire of totalizing rational control and collectivism.</span></td>
-      <td><ul class="readings"><li>Ursula K. Le Guin, “The Ones Who Walk Away from Omelas”</li><li>Krishan Kumar, <em>Utopia and Anti-Utopia in Modern Times</em> (excerpts)</li><li>(optional) George Orwell, “Review of ‘We’ by E. I. Zamyatin”</li><li>(optional) Ray Bradbury, <em>Fahrenheit 451</em></li></ul></td>
+      <td><ul class="readings"><li>Ursula K. Le Guin, “The Ones Who Walk Away from Omelas”</li><li>Krishan Kumar, <em>Utopia and Anti-Utopia in Modern Times</em> (excerpts)</li><li class="optional">(optional) George Orwell, “Review of ‘We’ by E. I. Zamyatin”</li><li class="optional">(optional) Ray Bradbury, <em>Fahrenheit 451</em></li></ul></td>
     </tr>
     <tr>
       <td>Tutorial</td>
@@ -307,8 +304,8 @@ Term 2, 2026–2027</p>
       <td class="week">15</td>
       <td>Lecture</td>
       <td class="date">16 Apr</td>
-      <td class="topic">Between <em>xiaoshuo</em> (“small talk”) and <em>dashuo</em> (“grand talk”)<span class="topic-note">Contemporary Chinese reflections on the utopian/dystopian impulse amid rapid modernization, social stratification, and technological change.</span></td>
-      <td><ul class="readings"><li>Wong Bik-wan, “Lost City” 黃碧雲〈失城〉</li><li>(optional) Hao Jingfang, “Folding Beijing” 郝景芳〈北京折疊〉</li><li>(optional) David Der-wei Wang, “The Panglossian Dream and Dark Consciousness”</li><li>(optional) Maciej Kurzynski, “Between the Not Yet and the And Yet”</li></ul></td>
+      <td class="topic">Between <em>xiaoshuo</em> (“small talk”) and <em>dashuo</em> (“grand talk”)<span class="topic-note">Hong Kong on the eve of 1997: Wong Bik-wan’s story of emigration, disillusionment, and violence, read against the “grand talk” of utopia in modern Chinese literature.</span></td>
+      <td><ul class="readings"><li>Wong Bik-wan, “Lost City” 黃碧雲〈失城〉</li><li class="optional">(optional) Hao Jingfang, “Folding Beijing” 郝景芳〈北京折疊〉</li><li class="optional">(optional) David Der-wei Wang, “The Panglossian Dream and Dark Consciousness”</li><li class="optional">(optional) Maciej Kurzynski, “Between the Not Yet and the And Yet”</li></ul></td>
     </tr>
   </tbody>
   <tbody class="due">
@@ -316,7 +313,7 @@ Term 2, 2026–2027</p>
       <td></td>
       <td></td>
       <td class="date">TBA</td>
-      <td colspan="2">Final paper due</td>
+      <td colspan="2"><strong>Final exam</strong> (2 hours, during the examination period, 28 April–11 May)</td>
     </tr>
   </tbody>
 </table>
