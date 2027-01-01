@@ -68,7 +68,7 @@ main ul.bibliography li { padding-left: 1.5rem; text-indent: -1.5rem; }
 <p>本課程允許學生使用人工智能工具完成作業，但每次使用均須明確記錄。凡使用人工智能工具協助完成的作業，均須附上聲明，註明所使用的工具，並說明其具體用途。不得在所提交的作業中原文照錄人工智能生成的內容，亦不得僅作表面修改後使用。違者將被視為學術不當行為，並會影響該作業的評核結果。學生亦須遵守<a href="https://www.ln.edu.hk/tlc/generative-artificial-intelligence/gai-guidelines-best-practices">大學指引</a>。</p>
 
 <h2>課程設計</h2>
-<p><strong>1. 大課：</strong>每週大課由教師講解一篇理論文章，並以之細讀一篇文學作品，示範理論如何進入文本分析。</p>
+<p><strong>1. 大課：</strong>每週大課由教師講解一篇理論文章，並以之細讀一篇文學作品，示範理論如何進入文本分析。第十三週不設新的理論文章，改為回顧全學期的理論。</p>
 <p><strong>2. 導修與小組報告：</strong>每組 2 至 4 人，於第三至十二週的導修中作一次三十分鐘的報告，隨後帶領全班討論。報告小組運用當週的理論文章詮釋另一篇文學作品，並回應下列問題：</p>
 <ul>
 <li>理論文章的核心論點是甚麼？</li>
@@ -103,7 +103,7 @@ main ul.bibliography li { padding-left: 1.5rem; text-indent: -1.5rem; }
     </tr>
     <tr>
       <td>導修</td>
-      <td><ul class="readings"><li>沈從文〈新與舊〉，收於《新與舊》（全班討論）</li><li>課程介紹、分組及分配報告週次</li></ul></td>
+      <td><ul class="readings"><li>沈從文〈新與舊〉，收於《新與舊》（全班討論）</li><li>課程介紹、說明小組報告的要求、分組及分配報告週次</li></ul></td>
     </tr>
   </tbody>
   <tbody class="block-b">
@@ -116,7 +116,7 @@ main ul.bibliography li { padding-left: 1.5rem; text-indent: -1.5rem; }
     </tr>
     <tr>
       <td>導修</td>
-      <td><ul class="readings"><li>全班討論〈果園城〉、〈說書人〉</li><li>說明小組報告的要求</li></ul></td>
+      <td><ul class="readings"><li>全班討論〈果園城〉、〈說書人〉</li></ul></td>
     </tr>
   </tbody>
   <tbody class="block-a">
@@ -299,7 +299,7 @@ main ul.bibliography li { padding-left: 1.5rem; text-indent: -1.5rem; }
 <li>皮埃爾．諾拉：〈記憶與歷史之間：場所問題〉，皮埃爾．諾拉主編，黃艷紅等譯：《記憶之場：法國國民意識的文化社會史》，南京：南京大學出版社，2015。</li>
 <li>雅克．德里達著，何一譯：《馬克思的幽靈：債務國家、哀悼活動和新國際》，北京：中國人民大學出版社，1999。</li>
 <li>班納迪克．安德森著，吳叡人譯：《想像的共同體：民族主義的起源與散布》，台北：時報文化，1999。</li>
-<li>宋明煒：〈再現「不可見」之物：中國科幻新浪潮的詩學問題〉，《二十一世紀》第157期（2016年2月）。</li>
+<li>宋明煒：〈再現「不可見」之物：中國科幻新浪潮的詩學問題〉，《二十一世紀》第157期（2016年10月）。</li>
 </ul>
 
 <h3>英文</h3>
