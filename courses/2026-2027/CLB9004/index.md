@@ -19,8 +19,8 @@ main ul.bibliography li { padding-left: 1.5rem; text-indent: -1.5rem; }
 <strong>世界文學專題：文學中的烏托邦思想</strong><br>
 Term 2, 2026–2027</p>
 <p><strong>Lecture:</strong> Fri, 1:30–3:30 pm (LYH 201/1)<br>
-<strong>Tutorial 1:</strong> Thu, 2:30–3:30 pm (Simon and Eleanor Kwok Building 107)<br>
-<strong>Tutorial 2:</strong> Thu, 3:30–4:30 pm (Simon and Eleanor Kwok Building 107)</p>
+<strong>Tutorial 1:</strong> Thu, 2:30–3:30 pm (SEK 107)<br>
+<strong>Tutorial 2:</strong> Thu, 3:30–4:30 pm (SEK 107)</p>
 <p><strong>Instructor:</strong> Maciej Kurzynski 馬傑 (maciej.kurzynski[at]ln.edu.hk)<br>
 <strong>Office hours:</strong> TBA<br>
 <strong>Language of Instruction:</strong> English</p>
@@ -55,7 +55,7 @@ Term 2, 2026–2027</p>
 <tbody>
 <tr><td>In-class participation</td><td>15%</td></tr>
 <tr><td>Oral presentation (group)</td><td>20%</td></tr>
-<tr><td>Midterm paper</td><td>25%</td></tr>
+<tr><td>Midterm test (in class)</td><td>25%</td></tr>
 <tr><td>Final paper</td><td>40%</td></tr>
 </tbody>
 </table>
@@ -80,6 +80,7 @@ Term 2, 2026–2027</p>
 <li>How are gender roles constructed?</li>
 <li>Is the vision practical or purely theoretical?</li>
 </ul>
+<p><strong>3. Midterm test.</strong> Students will write a short paper in English in class (1 hour).</p>
 
 <h2>Class Schedule</h2>
 <p>Lectures take place on Fridays. The tutorials on the following Thursday belong to the same week of the schedule.</p>
@@ -209,7 +210,7 @@ Term 2, 2026–2027</p>
       <td></td>
       <td></td>
       <td class="date">5 Mar</td>
-      <td colspan="2">Midterm paper due, 9:00 am</td>
+      <td colspan="2">Midterm test (1 hour, in class), followed by the lecture</td>
     </tr>
   </tbody>
   <tbody class="block-a">
@@ -282,7 +283,7 @@ Term 2, 2026–2027</p>
     <tr>
       <td>Tutorial</td>
       <td class="date">8 Apr</td>
-      <td><ul class="readings"><li>Edward Bellamy, <em>Looking Backward</em> 《回顧》 (Chapters 1–12, continued)</li></ul></td>
+      <td><ul class="readings"><li>Ray Bradbury, <em>Fahrenheit 451</em> 《華氏451度》 (full novel)</li></ul></td>
     </tr>
   </tbody>
   <tbody class="block-b">
@@ -305,7 +306,7 @@ Term 2, 2026–2027</p>
       <td>Lecture</td>
       <td class="date">16 Apr</td>
       <td class="topic">Between <em>xiaoshuo</em> (“small talk”) and <em>dashuo</em> (“grand talk”)<span class="topic-note">Contemporary Chinese reflections on the utopian/dystopian impulse amid rapid modernization, social stratification, and technological change.</span></td>
-      <td><ul class="readings"><li>Wong Bik-wan, “Lost City” 黃碧雲〈失城〉</li><li>Hao Jingfang, “Folding Beijing” 郝景芳〈北京折疊〉</li><li>(optional) David Wang, “The Panglossian Dream and Dark Consciousness”</li></ul></td>
+      <td><ul class="readings"><li>Wong Bik-wan, “Lost City” 黃碧雲〈失城〉</li><li>Hao Jingfang, “Folding Beijing” 郝景芳〈北京折疊〉</li><li>(optional) David Der-wei Wang, “The Panglossian Dream and Dark Consciousness”</li></ul></td>
     </tr>
   </tbody>
   <tbody class="due">
@@ -332,6 +333,7 @@ Term 2, 2026–2027</p>
 <li>Levitas, Ruth. <em>The Concept of Utopia</em>. Witney: Peter Lang, 2011.</li>
 <li>Lowe, Scott. <em>Mo Tzu’s Religious Blueprint for a Chinese Utopia</em>. Lewiston: Mellen, 1992.</li>
 <li>Manuel, Frank, and Fritzie Manuel. <em>Utopian Thought in the Western World</em>. Oxford: Blackwell, 1979.</li>
+<li>Mann, Jenny C. <em>The Forms of Utopia: Paradox, Labyrinth, and Recursion in the Renaissance</em>. Princeton: Princeton UP, 2026.</li>
 <li>Wu, Qingyun. <em>Female Rule in Chinese and English Literary Utopias</em>. Syracuse: Syracuse UP, 1995.</li>
 <li>白庚勝主編：《世界文學三百題》，上海：上海古籍出版社，2000。</li>
 <li>高千惠：《移動的地平線：藝文烏托邦簡史》，台北：藝術家出版社，2009。</li>
